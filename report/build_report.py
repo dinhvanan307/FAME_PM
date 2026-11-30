@@ -151,7 +151,7 @@ def append_portfolio(doc):
     doc.add_paragraph(
         f"Bảng 1 của D6.4 liệt kê {len(findings)} pilot với {portfolio['total_use_cases']} ca sử dụng. "
         "D6.2 mô tả vận hành từng pilot. D6.3 ghi kết quả đánh giá. Các dẫn trang dưới đây "
-        "dùng số trang của tệp PDF, tính cả trang bìa. Số liệu trong câu đầu mỗi mục do "
+        "dùng số trang của tệp PDF, tính cả trang bìa. Đoạn đầu của mỗi pilot dẫn số liệu do "
         "FAME báo cáo. Phần tiếp theo nêu nhận định quản lý của người viết."
     )
     for pilot in portfolio["pilots"]:
@@ -162,7 +162,7 @@ def append_portfolio(doc):
         paragraph = doc.add_paragraph()
         paragraph.add_run(f"Pilot {n} · {row['name_vi']}. ").bold = True
         paragraph.add_run(row["consortium_observation"])
-        page = row["evaluation_pdf_page"]
+        page = int(row["evaluation_pdf_page"])
         # Table 5 contains the three reported Pilot 5 figures on separate pages.
         locator = f"{page}–54" if n == 5 else page
         paragraph.add_run(f" [D6.3, Bảng {n}, tr. PDF {locator}]")
@@ -171,8 +171,9 @@ def append_portfolio(doc):
     checks = upstream["passed_boundary_cases"]
     doc.add_paragraph(
         f"Thực nghiệm Pilot 7. Hàm kiểm tra ngưỡng từ kho mã IIoT của đối tác cho "
-        f"kết quả dự kiến ở {checks}/{checks} ca biên trên {tested}/{upstream['configured_rows']} "
-        "cảm biến cấu hình. Giá trị đầu vào do người viết tạo từ ngưỡng của tác giả. "
+        f"kết quả dự kiến ở {checks} ca kiểm tra, với ba giá trị cho từng ngưỡng trong {upstream['boundaries']} ngưỡng "
+        f"của {tested}/{upstream['configured_rows']} dòng cấu hình. Người viết tạo đầu vào từ ngưỡng. "
+        "Muốn đánh giá lỗi trên dây chuyền thực, cần chuỗi đo vận hành và các sự cố đã xác nhận. "
         "Hai cảm biến thiếu loại ngưỡng. Ở mã 75PI823, giá trị CSV có dấu phẩy khác với "
         "SQL khởi tạo. Đề xuất giữ mở ngoại lệ tới khi bên vận hành xác nhận đơn vị và cách nạp. "
         "[D6.4, Bảng 53, tr. PDF 80–81]"

@@ -11,6 +11,18 @@ def printed_date(value):
 
 def append_schedule(doc, schedule):
     records = schedule["deliverables"]
+    start, end = schedule["rp2"]
+    due = sum(start <= row["due"] <= end for row in records)
+    delivered = sum(start <= row["delivered"] <= end for row in records)
+    carried = [r["deliverable"] for r in records if r["due"] < start <= r["delivered"] <= end]
+    period = next(p for p in doc.paragraphs if p.text.startswith("Kỳ báo cáo thứ hai."))
+    period.add_run(
+        f" Trong {len(records)} bản công khai, {due} bản đến hạn trong RP2 và {delivered} bản có ngày giao trong kỳ. "
+        f"Có {len(carried)} bản đến hạn trước kỳ nhưng giao hoặc nộp lại trong kỳ "
+        f"({', '.join(carried)}). Khi báo cáo tiến độ, PM cần theo dõi riêng các bản chuyển kỳ "
+        "để tránh tính chúng như sản phẩm đến hạn mới. "
+    )
+    source_link(period, "Sổ đối chiếu 32 bìa", "https://github.com/dinhvanan307/FAME_PM/blob/main/evidence/deliverables.csv")
     sources = {r["deliverable"]: r["source_url"].split("#")[0] for r in records}
     for index in range(0, len(records), 16):
         heading(

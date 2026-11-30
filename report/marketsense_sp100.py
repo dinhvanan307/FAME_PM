@@ -23,7 +23,7 @@ def append_marketsense(doc):
     labels = (("buy", "Mua"), ("hold", "Giữ"), ("sell", "Bán"))
     heading(doc, "K  Tín hiệu MarketSenseAI và lời giải thích")
     doc.add_paragraph(
-        f"Trên {integer(n)} quyết định, tín hiệu giữ chiếm tỷ lệ cao nhất. Người viết đếm lại từ "
+        f"Trong {integer(n)} tín hiệu do mô hình sinh, nhãn giữ xuất hiện nhiều nhất. Người viết đếm lại từ "
         f"CSV gốc của Fatouros và Metaxas, gồm {data['unique_tickers']} mã S&P 100 ở "
         f"{len(data['by_date'])} ngày cuối tháng. Tệp có cả ngày 31/12/2022, trước mốc "
         "01/01/2023 trong mô tả Zenodo. Kỳ cuối là 29/02/2024."
@@ -40,8 +40,9 @@ def append_marketsense(doc):
     doc.add_paragraph(
         f"Tháng 01/2024 có {january['buy']} tín hiệu mua, {january['hold']} giữ và "
         f"{january['sell']} bán. Tháng kế tiếp có {february['buy']} mua, {february['hold']} giữ "
-        f"và {february['sell']} bán. Chỉ {data['by_decision']['sell']} tín hiệu bán xuất hiện "
-        "trong toàn bộ 15 kỳ, nên một quyết định đơn lẻ đã làm thay đổi đáng kể tỷ lệ của nhóm này."
+        f"và {february['sell']} bán. Khi lấy mẫu để rà lời giải thích, PM có thể đọc toàn bộ "
+        f"{data['by_decision']['sell']} trường hợp bán vì nhóm này ít xuất hiện. Muốn đánh giá hiệu quả dự báo "
+        "cần giá ở chân trời dự báo đã định cho từng mã."
     )
     markers = data["marker_counts_by_decision"]
     fundamentals = sum(markers[k]["fundamentals"] for k, _ in labels)
@@ -95,7 +96,7 @@ def append_marketsense(doc):
         f"Nhận định của người viết. Ảnh chỉ bao phủ {len(joined)} trong "
         f"{data['by_date'][day]['buy']} mã có tín hiệu mua ngày đó. "
         f"Còn {integer(snapshot['signal_rows_without_snapshot'])} quan sát thiếu điểm ESG ghép được. "
-        f"PM chấp nhận {len(joined)} dòng truy vết đến ảnh. Ngày cập nhật từng điểm ESG và các kỳ còn lại "
+        f"Người viết xác nhận {len(joined)} dòng trùng mã và ngày dự báo. Ngày cập nhật từng điểm ESG và các kỳ còn lại "
         "cần thêm bằng chứng. Tập con chỉ có nhãn mua nên chưa thể đánh giá tác động của ESG "
         "lên lựa chọn mua, giữ hoặc bán. R4 và R6 vẫn cần năm cấu hình trọng số từ công cụ gốc."
     )

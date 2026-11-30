@@ -21,6 +21,16 @@ class SubmissionReportTests(unittest.TestCase):
         with ZipFile(ROOT / "FAME_Bao_cao_cuoi_ky.docx") as file:
             cls.body = ET.fromstring(file.read("word/document.xml")).find(W + "body")
 
+    def test_six_kpi_method_is_attached_to_its_results(self):
+        paragraphs = self.body.findall(W + "p")
+        heading = next(i for i, p in enumerate(paragraphs)
+                       if p.find(f"{W}pPr/{W}pStyle[@{W}val='Heading2']") is not None
+                       and text(p).startswith("6.6 "))
+        method = paragraphs[heading + 1]
+        self.assertIn("Mỗi KPI có một quyết định A và một quyết định B", text(method))
+        self.assertEqual([text(link) for link in method.findall(W + "hyperlink")],
+                         ["Phiếu P1", "Phiếu P2", "Bảng tổng hợp A/B"])
+
     def test_risks_link_register_issues_priorities_and_kpi_evidence(self):
         def table_before(anchor):
             body = list(self.body)

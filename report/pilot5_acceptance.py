@@ -12,7 +12,9 @@ LINK = "https://github.com/dinhvanan307/FAME_PM/tree/main/Pilot5_nghiem_thu"
 
 def append_acceptance(doc, review):
     data = json.loads((ROOT / "Pilot5_nghiem_thu/phep_do.json").read_text(encoding="utf-8"))
-    d = lambda n: f"{n:,}".replace(",", ".")
+    def count_text(n):
+        return f"{n:,}".replace(",", ".")
+
     rows = data["exceptions"]
     heading(doc, "K  Biên bản tái kiểm điểm ESG của Pilot 5")
     first = json.loads((ROOT / "results/pm_results.json").read_text(encoding="utf-8"))["independent_review"]
@@ -33,17 +35,18 @@ def append_acceptance(doc, review):
               f"Trên 603 dòng tiếp theo, ngưỡng từng ô là 10⁻⁸ điểm. Người viết đã biết kết quả "
               "thăm dò lúc khóa tiêu chí ở commit 7ac10f3. Lượt xác nhận dùng lại cùng bản phát hành.")
     p = doc.add_paragraph()
-    p.add_run("Thay đổi được kiểm soát. ").bold = True
+    p.add_run("Phạm vi tái kiểm trên bản xuất v1. ").bold = True
     p.add_run(f"Lần đầu ghép được {data['tickers'] - len(rows)} mã với một ngành. Lượt sau kiểm đủ "
               f"{data['tickers']} mã bằng cách dùng trung bình tám ngành theo từng dòng cho chín mã còn lại. "
-              f"Số ô được tái tạo đúng tăng từ {d(data['baseline_matched'])} lên {d(data['matched'])} "
-              f"trên {d(data['denominator'])} ô E/S/G, tương ứng 91% lên 100%. "
+              f"Lần đầu tái tạo được {count_text(data['baseline_matched'])} ô thuộc nhóm đã ghép. Lần sau khớp "
+              f"{count_text(data['matched'])}/{count_text(data['denominator'])} ô. Tỷ lệ 91% và 100% tính trên tổng số ô cần tái kiểm. "
+              "Chín mã ban đầu được để ngoài phép kiểm. "
               f"Sai số tuyệt đối lớn nhất {data['max_abs_pillar_error']} điểm.")
     tab = table(doc, ["Mã ngoại lệ", "Trụ E/S/G khớp trên 1.809", "Tổng điều chỉnh khớp trên 603",
                       "Giữ tham chiếu cố định, trên 1.809"], [3.2,4.0,4.1,4.1])
     for r in rows:
-        for cell, value in zip(tab.add_row().cells,(r["ticker"],d(r["adjusted_pillars_matched"]),
-                              d(r["adjusted_total_matched"]),d(r["frozen_reference_matched"]))):
+        for cell, value in zip(tab.add_row().cells,(r["ticker"],count_text(r["adjusted_pillars_matched"]),
+                              count_text(r["adjusted_total_matched"]),count_text(r["frozen_reference_matched"]))):
             td(cell, value)
     p = doc.add_paragraph()
     p.add_run("Quyết định và giới hạn. ").bold = True
@@ -53,7 +56,7 @@ def append_acceptance(doc, review):
     p = doc.add_paragraph()
     p.add_run("Kiểm soát tiến độ và chất lượng. ").bold = True
     p.add_run("Biên bản kỹ thuật lập ngày 25/11/2026. Lịch đề xuất chấm 26/11, đối soát 27/11. "
-              "P1 làm A trước, P2 làm B trước. ")
+              "Thứ tự phân công trên phiếu là A trước với P1, B trước với P2. ")
     p.add_run("Chờ đủ hai phiếu để so sánh A/B." if review["comparison"] is None
               else "Xem bảng kết quả hai phiếu độc lập trong phụ lục này. Quyết định cuối chờ PM xét căn cứ và ký.")
     p = doc.add_paragraph(style="Minicap")
@@ -97,7 +100,7 @@ def append_codex_review(doc):
         title, decision, seconds, reason = records[case]
         for cell, text in zip(t.add_row().cells, (case + " · " + title, decision, str(seconds), reason)):
             td(cell, text)
-    doc.add_paragraph("Đây là một lượt tự kiểm. PM chỉ tính mức đồng thuận và so sánh hiệu quả checklist "
+    doc.add_paragraph("Một lượt tự kiểm chưa đo được sự nhất trí giữa người chấm. PM có thể đối chiếu quyết định và thời gian mô tả "
                       "khi nhận đủ hai phiếu chấm độc lập P1 và P2.")
     p = doc.add_paragraph(style="Minicap")
     source_link(p, "Phiếu Excel có giờ và căn cứ từng hồ sơ", LINK.replace("/tree/", "/blob/") + "/" + filename)
@@ -126,7 +129,7 @@ def append_weight_evidence(doc):
         ("R6\nP5-13",
          "Hình 43 cho chọn trọng số ESG tùy chỉnh, ô đang để trống. Hình 44 ghi danh mục "
          "MS023 ngày 18/09/2025, gồm ABBV.US 15,54% và CVS.US 14,90%.",
-         "Giữ mở. Xác nhận bộ tối ưu trả phân bổ theo mã. Còn thiếu chuỗi đầu vào E/S/G và "
+         "Giữ mở. Ảnh trong báo cáo FAME cho thấy một danh mục mẫu. Đợt rà của bài chỉ đối chiếu ảnh. Còn thiếu chuỗi đầu vào E/S/G và "
          "khuyến nghị ghép được theo từng lượt ở ít nhất năm cấu hình.",
          [("D6.2 · hình 43", "d62", 48), ("Hình 44", "d62", 49)]),
     ]

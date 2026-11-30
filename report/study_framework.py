@@ -49,9 +49,9 @@ def add_study_framework(doc, data):
             p.clear()
             p.add_run("Cách đọc sổ.  ").bold = True
             p.add_run(
-                "Mỗi rủi ro dùng một mã RR xuyên suốt Bảng 5.1–5.4. Từ tình huống ở Bảng 5.1, "
-                "người đọc theo mã để tìm sự việc đã ghi nhận trong nhật ký, mức ưu tiên và "
-                "bằng chứng cần bổ sung. Mục 5.4 trình bày cách áp dụng cho ca RR-04."
+                "Mỗi mã RR bắt đầu ở Bảng 5.1. Bảng 5.2 dùng lại mã khi có sự việc đã quan sát. "
+                "Bảng 5.3 xếp hạng các rủi ro người viết có căn cứ chấm điểm. "
+                "Bảng 5.4 theo riêng RR-04 và ghi bằng chứng cần bổ sung cho từng KPI."
             )
     end = chapter_end(doc, "1.3 ")
     end.insert_paragraph_before("1.4  Đường cơ sở và quy tắc kiểm soát", style="Heading 2")
@@ -117,7 +117,7 @@ def add_study_framework(doc, data):
     a, b = review["A"], review["B"]
     add_subsection(
         end, "7.5.3  Checklist cải thiện được gì?",
-        "Trong đối chiếu hồi cứu, biểu mẫu giúp ghi đầu mối xử lý hồ sơ mở. Trong buổi chấm "
+        "Ở bảng hồi cứu B, người viết ghi vai trò đề xuất cho ba hồ sơ đang mở. Trong buổi chấm "
         f"độc lập, cách A khớp tham chiếu {a['matches']}/{a['n']} lần, cách B khớp "
         f"{b['matches']}/{b['n']} lần. Thời gian từ lúc hiển thị đến lúc bấm chỉ đo thao tác "
         "trên phiếu. Muốn biết thời gian thẩm định thực sự thay đổi ra sao, lần sau phải "

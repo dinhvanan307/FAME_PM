@@ -48,11 +48,12 @@ def add_management_synthesis(doc, data):
         "Nếu thiếu người kiểm tra.",
         f"Người viết giả định mỗi hồ sơ cần một ca {HOURS} giờ, chỉ bắt đầu từ ngày giao "
         f"ghi trên bìa. Trong mô phỏng ProjectLibre, thêm một người hỗ trợ làm số giờ "
-        f"vượt năng lực ngày đầu giảm từ {a['request_excess']} xuống {b['request_excess']}. "
+        f"vượt năng lực nếu cùng giao ngày đầu giảm từ {a['request_excess']} xuống {b['request_excess']} giờ. "
         f"Sau khi dàn việc theo năng lực, số hồ sơ kịp mốc tăng từ {a['on_target']} lên "
         f"{b['on_target']} trong {len(covers)} hồ sơ. Hồ sơ cuối chuyển từ ngày "
         f"{a['last']:%d/%m} sang {b['last']:%d/%m}, sớm {(a['last'] - b['last']).days} "
-        f"ngày lịch. Cả hai phương án vẫn cần {len(covers) * HOURS} giờ công. Để phê duyệt "
+        f"ngày lịch. Sau khi dàn việc, mỗi người làm trong giới hạn một ca mỗi ngày. "
+        f"Tổng nhu cầu vẫn là {len(covers) * HOURS} giờ công. Để phê duyệt "
         "kinh phí hỗ trợ, người quản lý cần biết đơn giá và công việc người hỗ trợ phải tạm dừng. ",
     )
     source_link(schedule, "Lịch giao và phân công", REPO + "results/qa/lich_giao.csv")
@@ -67,8 +68,8 @@ def add_management_synthesis(doc, data):
         f"{review['B']['false_approvals']}/{review['B']['missing_evidence_cases']} hồ sơ "
         "thiếu căn cứ. Trong lần đối chiếu hồi cứu, số hồ sơ mở có ghi đầu mối đề xuất "
         f"tăng từ {retro['A']['with_owner']}/{retro['A']['open']} lên "
-        f"{retro['B']['with_owner']}/{retro['B']['open']}. Cải thiện quan sát được là "
-        "biết tìm ai để bổ sung hồ sơ. Kết quả chấm độc lập chưa cho thấy giảm duyệt nhầm. ",
+        f"{retro['B']['with_owner']}/{retro['B']['open']}. Người viết đã ghi vai trò cần liên hệ. "
+        "Muốn xác nhận hồ sơ được xử lý, cần có phản hồi nhận việc và bằng chứng trả về. ",
     )
     source_link(
         quality,
@@ -86,8 +87,8 @@ def add_management_synthesis(doc, data):
         "báo cáo đánh giá chưa cho biết bao nhiêu người đủ điều kiện đã sử dụng công cụ. "
         "Giữ hồ sơ ở trạng thái chờ. Đầu mối vận hành Pilot 5 cần xác nhận kỳ đo, tổng số người "
         "đủ điều kiện và số người trong nhóm đó đã dùng công cụ. Khi nhận đủ căn cứ, người "
-        "chấm tính lại tỷ lệ và so với ngưỡng. Quyết định bổ sung nhân sự ở mục 3.5 chỉ giải "
-        "quyết thời gian xử lý. Điều kiện ký của ca này được theo dõi dưới mã RR-04 ở Chương 5. ",
+        "chấm tính lại tỷ lệ và so với ngưỡng. Mục 3.5 mô phỏng thời gian xử lý hồ sơ khi tăng nhân sự. "
+        "Điều kiện ký của ca này được theo dõi dưới mã RR-04 ở Chương 5. ",
     )
     source_link(decision, "D6.4, tr. PDF 70", usage["target_source"])
     decision.add_run(". ")

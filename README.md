@@ -61,6 +61,8 @@ FAME (*Federated decentralized trusted dAta Marketplace for Embedded finance*) l
 
 ## Báo cáo và tệp thực hành
 
+[Bản rà theo trang trước khi nộp](docs/ra-lan-cuoi.md) ghi nhận định đã sửa, nguồn đối chiếu và giới hạn của từng phép đo.
+
 - [Báo cáo cuối kỳ dạng PDF](./FAME_Bao_cao_cuoi_ky.pdf) và [bản Word](./FAME_Bao_cao_cuoi_ky.docx). Hai định dạng dùng chung bản thảo tiếng Việt. Mục 1.5 chỉ cách lần về dữ liệu. Chương 3 có lịch D6.4, kỳ RP2 và mô phỏng tải QA. Mục 6.5–6.6 phân tích hai cách nghiệm thu. Mục 7.4–7.5 tổng hợp quyết định và giới hạn bằng chứng. Mục lục và danh mục bảng, hình dẫn đến đúng vị trí trong cả hai tệp.
 - [Lịch ProjectLibre](./FAME_Lich_ProjectLibre.pod) và [bản Microsoft Project XML](./FAME_Lich_MS_Project.xml). Mở tệp .pod bằng ProjectLibre. Các dòng 24–26 hiển thị khoảng báo cáo RP2 và hai ngày ranh giới do CORDIS công bố.
 - [Workbook nghiệm thu hồi cứu](./FAME_Nghiem_thu_6_KPI.xlsx) lưu quyết định ban đầu, phép kiểm tra và sổ đối chiếu ngày.

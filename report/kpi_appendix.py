@@ -82,13 +82,13 @@ def append_register(doc):
         f"Đối chiếu toàn dự án. Trong {len(rows)} KPI của bảy pilot, người viết xếp "
         f"{counts[STATUSES[0]]} đạt, {counts[STATUSES[1]]} không đạt, "
         f"{counts[STATUSES[2]]} thiếu bằng chứng và {counts[STATUSES[3]]} không áp dụng theo FAME. "
-        "Phụ lục G ghi từng chỉ tiêu. Phụ lục H giải thích vì sao 2 trong 25 hồ sơ đã được đóng sau khi đối chiếu thêm nguồn. Phụ lục I trình bày phép thử trên 23 hồ sơ còn mở và dữ liệu cần bổ sung."
+        "Phụ lục G–I lưu bằng chứng từng KPI, lý do đóng 2 trong 25 hồ sơ và dữ liệu cần xin cho 23 hồ sơ còn mở."
     )
     pilot_result = next(p for p in doc.paragraphs if p.text.startswith("Ở Pilot 5, nhóm FAME báo cáo"))
     pilot_result.insert_paragraph_before(
-        f"Từ đặc tả D6.4 và báo cáo đánh giá D6.3, người viết đối chiếu {len(rows)} KPI của bảy thí điểm. "
+        f"Từ đặc tả và kết quả FAME công bố, người viết đối chiếu {len(rows)} KPI của bảy thí điểm. "
         f"Có {counts[STATUSES[0]]} chỉ tiêu đạt, {counts[STATUSES[1]]} không đạt, {counts[STATUSES[2]]} thiếu bằng chứng "
-        f"và {counts[STATUSES[3]]} chỉ tiêu FAME ghi không áp dụng. Có thể tra mục tiêu, số đo và quyết định từng dòng ở Phụ lục G."
+        f"và {counts[STATUSES[3]]} chỉ tiêu FAME ghi không áp dụng. Phụ lục G dẫn tới trang nguồn của từng chỉ tiêu."
     )
     conclusion = next(
         p for p in doc.paragraphs if p.text.startswith("Kết quả so sánh quản lý.")
@@ -121,12 +121,12 @@ def append_register(doc):
     doc.add_paragraph(
         "Mục tiêu nhiều điều kiện chỉ đóng khi có bằng chứng đủ các điều kiện. "
         "Chỉ tiêu có số đo dưới ngưỡng hoặc được FAME ghi rõ dưới ngưỡng được xếp không đạt. "
-        "Ô NA hoặc nhận xét định tính về một ngưỡng số được giữ mở. Tháng của pha đánh giá "
+        "Khi thiếu số đo hoặc chỉ có nhận xét định tính về một ngưỡng số, giữ mở hồ sơ. Trường hợp FAME nêu rõ điều kiện thử chưa xảy ra được ghi riêng ở chú thích ¹. Tháng của pha đánh giá "
         "và ngày thu thập quan sát riêng được phân biệt ở đầu từng bảng."
     )
     doc.add_paragraph(
-        "Ví dụ về thay đổi mục tiêu. D6.4 yêu cầu nhập đủ 100% bản ghi theo từng bộ dữ liệu "
-        "của Pilot 4. D6.3 đổi sang đếm hơn 20 bản ghi và báo cáo 33. Kết luận đối với yêu cầu "
+        "Hai tài liệu dùng hai cách đo. D6.4 yêu cầu nhập đủ 100% bản ghi theo từng bộ dữ liệu "
+        "của Pilot 4. D6.3 dùng ngưỡng trên 20 bản ghi và báo cáo 33. Kết luận đối với yêu cầu "
         "gốc cần mẫu số của từng nguồn hoặc hồ sơ phê duyệt thay đổi. Xem P4-02."
     )
     p = compact(doc.add_paragraph())
@@ -284,7 +284,7 @@ def append_execution(doc, rows):
     doc.add_paragraph(
         "Pilot 3. Người viết chạy hàm searchAssets từ gói FDAC gốc với ba ví dụ do FAME cung cấp. "
         "Cả ba giữ nguyên nội dung truy vấn và trả được phản hồi thử. Tầng truyền dữ liệu dùng mẫu "
-        "trong bộ nhớ. Phép thử xác nhận cách hoạt động của mã máy khách. Muốn xét ngưỡng vận hành "
+        "trong bộ nhớ. Kết quả chỉ xác nhận mã máy khách chuyển đúng ba truy vấn và nhận phản hồi giả lập. Muốn xét ngưỡng vận hành "
         "của Pilot 3, cần đếm các sự kiện thực tế theo loại và kỳ."
     )
     doc.add_paragraph(

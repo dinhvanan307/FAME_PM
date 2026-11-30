@@ -90,7 +90,7 @@ def add_pilot_evaluation(doc):
     p.add_run("Cách tính của người viết. ").bold = True
     p.add_run("Mỗi pilot có trọng số bằng nhau. Với mỗi chiều, cộng bảy nhãn số in trong hình, chia bảy "
               "rồi làm tròn đến hai chữ số thập phân. Kết quả khớp Hình 16 ở cả năm chiều. "
-              "Chưa có phiếu từng người, cỡ mẫu theo câu và quy tắc xử lý phiếu thiếu để tính lại từ cấp người trả lời.")
+              "Đây là điểm tự đánh giá tại pha 1. Để đo thay đổi sau điều chỉnh cần khảo sát lặp cùng thang đo và kiểm tra thành phần người trả lời. Chưa có phiếu gốc để tính lại điểm từng pilot.")
     p = doc.add_paragraph()
     p.add_run("Hàm ý quản lý. ").bold = True
     p.add_run("Pilot 4 có điểm thị trường 4,17 và công nghệ 2,33. Người viết đề xuất kiểm tra vận hành "
