@@ -8,7 +8,7 @@ from docx.text.paragraph import Paragraph
 
 # Key by the first two column labels when two tables start with the same label.
 EXHIBITS = {
-    "Phép so sánh của người viết": (
+    "Phép so sánh": (
         "E",
         "Độ nhạy của thứ hạng ESG theo cách tính điểm",
     ),

@@ -4,7 +4,7 @@
 
 Ở pha 1, các pilot và bên liên quan trả lời câu hỏi theo thang 1–5. FAME tổng hợp điểm theo năm chiều. Bộ Excel của FAME gồm bốn phần về kỹ thuật, kinh doanh, bảng hỏi Pentagon và hội thảo. Ở pha 2, FAME đối chiếu điểm trưởng thành với biến động KPI và ý kiến bên liên quan. Một điểm ở trục Compliance phản ánh tự đánh giá về tuân thủ. Để xác nhận một tỷ lệ tuân thủ cần dữ liệu kiểm toán riêng. [D6.3 tr. 11](https://www.fame-horizon.eu/wp-content/uploads/2025/05/FAME-D6.3-Techno-Economic-Evaluation-and-Stakeholders-Feedback.pdf#page=11) · [D6.3 tr. 12](https://www.fame-horizon.eu/wp-content/uploads/2025/05/FAME-D6.3-Techno-Economic-Evaluation-and-Stakeholders-Feedback.pdf#page=12) · [D6.3 tr. 13](https://www.fame-horizon.eu/wp-content/uploads/2025/05/FAME-D6.3-Techno-Economic-Evaluation-and-Stakeholders-Feedback.pdf#page=13) · [D6.3 tr. 76](https://www.fame-horizon.eu/wp-content/uploads/2025/05/FAME-D6.3-Techno-Economic-Evaluation-and-Stakeholders-Feedback.pdf#page=76)
 
-Bảng chép nhãn số in ở năm ô bên dưới biểu đồ của từng pilot. Mỗi liên kết mở đúng trang PDF tính từ bìa. Hai dòng cuối phân biệt số FAME công bố với phép tính của người viết. Đơn vị là điểm trên thang 1–5.
+Bảng chép nhãn số in ở năm ô bên dưới biểu đồ của từng pilot. Mỗi liên kết mở đúng trang PDF tính từ bìa. Hai dòng cuối phân biệt số FAME công bố với điểm em tính lại. Đơn vị là điểm trên thang 1–5.
 
 | Pilot | Market | Customer | Compliance | Resources | Technology | Nguồn |
 |---|---:|---:|---:|---:|---:|---|
@@ -16,13 +16,13 @@ Bảng chép nhãn số in ở năm ô bên dưới biểu đồ của từng pi
 | Pilot 6 | 3,92 | 3,67 | 1,00 | 2,25 | 2,50 | [Hình 13, tr. 59](https://www.fame-horizon.eu/wp-content/uploads/2025/05/FAME-D6.3-Techno-Economic-Evaluation-and-Stakeholders-Feedback.pdf#page=59) |
 | Pilot 7 | 4,50 | 4,75 | 5,00 | 4,50 | 4,83 | [Hình 15, tr. 66](https://www.fame-horizon.eu/wp-content/uploads/2025/05/FAME-D6.3-Techno-Economic-Evaluation-and-Stakeholders-Feedback.pdf#page=66) |
 | FAME công bố | 3,85 | 3,63 | 3,33 | 3,51 | 3,28 | [Hình 16, tr. 82](https://www.fame-horizon.eu/wp-content/uploads/2025/05/FAME-D6.3-Techno-Economic-Evaluation-and-Stakeholders-Feedback.pdf#page=82) |
-| Người viết tính lại | 3,85 | 3,63 | 3,33 | 3,51 | 3,28 | Trung bình đều theo pilot |
+| Điểm tính lại | 3,85 | 3,63 | 3,33 | 3,51 | 3,28 | Trung bình đều theo pilot |
 
-Người viết lấy tổng bảy điểm đã in của mỗi chiều chia bảy, làm tròn một lần đến hai chữ số. Cả năm phép tính khớp Hình 16. Chưa có phiếu từng người, cỡ mẫu từng câu và quy tắc xử lý câu bỏ trống để tính lại điểm của mỗi pilot từ đầu hoặc ước lượng độ bất định.
+Em lấy tổng bảy điểm đã in của mỗi chiều chia bảy, làm tròn một lần đến hai chữ số. Cả năm phép tính khớp Hình 16. Chưa có phiếu từng người, cỡ mẫu từng câu và quy tắc xử lý câu bỏ trống để tính lại điểm của mỗi pilot từ đầu hoặc ước lượng độ bất định.
 
 ## Quyết định quản lý từ bảng điểm
 
-Phân tích của người viết. Điểm Technology bình quân là 3,28. Pilot 4 có Market 4,17 và Technology 2,33. Trước khi mở rộng, nên ưu tiên kiểm tra khả năng tích hợp và vận hành ở chính pilot này. Điểm Compliance 3,33 toàn dự án che khuất khoảng từ 1,00 ở Pilot 6 đến 5,00 ở Pilot 7. Người quản lý cần xem hồ sơ từng pilot trước khi phê duyệt rủi ro tuân thủ. Ở Pilot 5, Compliance đạt 4,60 nhưng KPI P5-08 yêu cầu ít nhất 80% danh mục đáp ứng tiêu chí ESG. Muốn đóng KPI phải có số danh mục đạt và tổng số danh mục được kiểm tra cùng kỳ. [D6.3 tr. 52](https://www.fame-horizon.eu/wp-content/uploads/2025/05/FAME-D6.3-Techno-Economic-Evaluation-and-Stakeholders-Feedback.pdf#page=52) · [Ma trận nghiệm thu](../evidence/kpi_matrix.csv)
+Phân tích. Điểm Technology bình quân là 3,28. Pilot 4 có Market 4,17 và Technology 2,33. Trước khi mở rộng, nên ưu tiên kiểm tra khả năng tích hợp và vận hành ở chính pilot này. Điểm Compliance 3,33 toàn dự án che khuất khoảng từ 1,00 ở Pilot 6 đến 5,00 ở Pilot 7. Người quản lý cần xem hồ sơ từng pilot trước khi phê duyệt rủi ro tuân thủ. Ở Pilot 5, Compliance đạt 4,60 nhưng KPI P5-08 yêu cầu ít nhất 80% danh mục đáp ứng tiêu chí ESG. Muốn đóng KPI phải có số danh mục đạt và tổng số danh mục được kiểm tra cùng kỳ. [D6.3 tr. 52](https://www.fame-horizon.eu/wp-content/uploads/2025/05/FAME-D6.3-Techno-Economic-Evaluation-and-Stakeholders-Feedback.pdf#page=52) · [Ma trận nghiệm thu](../evidence/kpi_matrix.csv)
 
 ## Pilot 5 từ phản hồi đến kiểm chứng
 
@@ -34,7 +34,7 @@ D6.3 gọi M28–M36 (tháng 4–12/2025) là kỳ đánh giá pha 2 và vẫn l
 
 ### Quyết định và giới hạn truy vết
 
-**FAME và phân tích của người viết.** Trong M31–M33, nhóm phân tích phản hồi và chỉnh thuật toán, giao diện. FAME ghi rõ các vòng góp ý dẫn tới chỉnh cách gán trọng số, bộ lọc mặc định và phần hiển thị. Người viết xem đây là điều chỉnh trong phạm vi hiện có. Hồ sơ công khai chưa chỉ ra người phê duyệt và phiên bản của từng thay đổi. Buổi tháng 11 dùng bản đã cập nhật. [D6.3 tr. 55](https://www.fame-horizon.eu/wp-content/uploads/2025/05/FAME-D6.3-Techno-Economic-Evaluation-and-Stakeholders-Feedback.pdf#page=55) · [D6.3 tr. 74](https://www.fame-horizon.eu/wp-content/uploads/2025/05/FAME-D6.3-Techno-Economic-Evaluation-and-Stakeholders-Feedback.pdf#page=74)
+**FAME và nhận định về phạm vi.** Trong M31–M33, nhóm phân tích phản hồi và chỉnh thuật toán, giao diện. FAME ghi rõ các vòng góp ý dẫn tới chỉnh cách gán trọng số, bộ lọc mặc định và phần hiển thị. Theo em, các điều chỉnh này vẫn nằm trong phạm vi hiện có. Hồ sơ công khai chưa chỉ ra người phê duyệt và phiên bản của từng thay đổi. Buổi tháng 11 dùng bản đã cập nhật. [D6.3 tr. 55](https://www.fame-horizon.eu/wp-content/uploads/2025/05/FAME-D6.3-Techno-Economic-Evaluation-and-Stakeholders-Feedback.pdf#page=55) · [D6.3 tr. 74](https://www.fame-horizon.eu/wp-content/uploads/2025/05/FAME-D6.3-Techno-Economic-Evaluation-and-Stakeholders-Feedback.pdf#page=74)
 
 ### Thay đổi quan sát được ở sản phẩm
 
@@ -44,11 +44,11 @@ D6.3 gọi M28–M36 (tháng 4–12/2025) là kỳ đánh giá pha 2 và vẫn l
 
 **FAME.** Điểm hài lòng chung với công cụ đạt 4,2/5 so với mục tiêu 4,0/5. Thời gian tạo báo cáo từ trên 2 giờ xuống dưới 45 phút, đạt ngưỡng tối đa 1 giờ. Đây là số của cả công cụ trong kỳ đánh giá. Tài liệu không tách mức đóng góp của thay đổi giao diện hay của riêng chức năng trọng số. [D6.3 tr. 53](https://www.fame-horizon.eu/wp-content/uploads/2025/05/FAME-D6.3-Techno-Economic-Evaluation-and-Stakeholders-Feedback.pdf#page=53) · [D6.3 tr. 54](https://www.fame-horizon.eu/wp-content/uploads/2025/05/FAME-D6.3-Techno-Economic-Evaluation-and-Stakeholders-Feedback.pdf#page=54)
 
-### Tái kiểm của người viết và quyết định nghiệm thu
+### Kết quả tái kiểm và quyết định nghiệm thu
 
-Trên ba tệp E/S/G gốc của Zenodo, người viết giữ nguyên 100 mã và từng dòng đầu vào, thử 15 cấu hình. So với ba trụ bằng nhau, tỷ trọng 50/25/25 làm đổi thành phần top 5 ở 39/604 dòng. Bản xuất chỉ có 3 bộ điểm phân biệt và thiếu khóa ngày. Phép thử đo độ nhạy của cách xếp hạng do người viết lập trình. [Dữ liệu của tác giả](https://zenodo.org/records/17175084) · [Đầu ra từng cấu hình](../results/open23_runs.json)
+Trên ba tệp E/S/G gốc của Zenodo, em giữ nguyên 100 mã và từng dòng đầu vào, thử 15 cấu hình. So với ba trụ bằng nhau, tỷ trọng 50/25/25 làm đổi thành phần top 5 ở 39/604 dòng. Bản xuất chỉ có 3 bộ điểm phân biệt và thiếu khóa ngày. Phép thử đo độ nhạy của cách xếp hạng em dùng trong bài. [Dữ liệu của tác giả](https://zenodo.org/records/17175084) · [Đầu ra từng cấu hình](../results/open23_runs.json)
 
-Người viết giữ mở P5-12 và P5-13. Để nghiệm thu, JRC/KM Cube cần cung cấp mã phiên bản và bản ghi kiểm thử ít nhất năm mức theo đặc tả trên đúng giao diện và bộ tối ưu. Mỗi ca ghi đầu vào, vector E/S/G hiển thị, cấu hình được nhận và khuyến nghị đầu ra. Để kiểm tra độc lập liên hệ giữa từng góp ý và bản phát hành, cần yêu cầu thay đổi, người phê duyệt và phiên bản bàn giao tương ứng. [D6.4 tr. 70](https://www.fame-horizon.eu/wp-content/uploads/2026/02/FAME-D6.4-Use-Cases-Specification-and-Pilot-Sites-Preparation.-II.pdf#page=70) · [Hồ sơ chứng cứ còn thiếu](../evidence/open23_requests.csv)
+Em giữ mở P5-12 và P5-13. Để nghiệm thu, JRC/KM Cube cần cung cấp mã phiên bản và bản ghi kiểm thử ít nhất năm mức theo đặc tả trên đúng giao diện và bộ tối ưu. Mỗi ca ghi đầu vào, vector E/S/G hiển thị, cấu hình được nhận và khuyến nghị đầu ra. Để kiểm tra độc lập liên hệ giữa từng góp ý và bản phát hành, cần yêu cầu thay đổi, người phê duyệt và phiên bản bàn giao tương ứng. [D6.4 tr. 70](https://www.fame-horizon.eu/wp-content/uploads/2026/02/FAME-D6.4-Use-Cases-Specification-and-Pilot-Sites-Preparation.-II.pdf#page=70) · [Hồ sơ chứng cứ còn thiếu](../evidence/open23_requests.csv)
 
 ## Chạy lại từ thư mục gốc
 

@@ -121,7 +121,7 @@ class SubmissionReportTests(unittest.TestCase):
         conclusion = next(
             text(p)
             for p in self.body.findall(W + "p")
-            if text(p).startswith("Kết luận thực nghiệm của người viết.")
+            if text(p).startswith("Kết luận thực nghiệm.")
         )
         self.assertIn(f"{pm['esg']['tickers']} mã", conclusion)
         self.assertIn(f"{confirmed['tickers']} mã", conclusion)

@@ -16,7 +16,7 @@ const states = ["Đạt", "Không đạt", "Thiếu bằng chứng", "Không áp
 const ink = "#17344B", teal = "#14666B", pale = "#EDF5F4";
 const keys = ["id", "pilot", "kpi", "target", "actual", "assessment", "rationale", "period",
               "target_pages", "actual_pages", "period_url", "supporting_url", "source_name", "legacy_id"];
-const headers = ["Mã KPI", "Pilot", "Chỉ tiêu", "Mục tiêu D6.4", "Kết quả FAME (D6.3)", "Kết luận của người viết",
+const headers = ["Mã KPI", "Pilot", "Chỉ tiêu", "Mục tiêu D6.4", "Kết quả FAME (D6.3)", "Kết luận nghiệm thu",
                  "Căn cứ / phần còn thiếu", "Kỳ đánh giá", "Trang D6.4", "Trang D6.3", "Nguồn kỳ đo", "Nguồn bổ sung",
                  "Tên trong đặc tả", "Mã 6 KPI"];
 const end = rows.length + 1;
@@ -71,7 +71,7 @@ const title = mergedText(summary,"A1:F1","Nghiệm thu 65 KPI của FAME");
 heading(title, ink);
 title.format.font = {name:"Calibri", size:18,bold:true,color:"#FFFFFF"};
 title.format.rowHeight=38;
-const intro=mergedText(summary,"A2:F2","Đặc tả D6.4 và kết quả giai đoạn 2 trong D6.3. Kết luận do người viết đánh giá theo mục tiêu gốc.");
+const intro=mergedText(summary,"A2:F2","Đặc tả D6.4 và kết quả giai đoạn 2 trong D6.3. Em đối chiếu kết quả với mục tiêu gốc để đưa ra kết luận.");
 intro.format.rowHeight=36; intro.format.wrapText=true;
 summary.getRange("A5:F5").values = [["Pilot","Số KPI",...states]];
 heading(summary.getRange("A5:F5")); summary.getRange("A5:F5").format.rowHeight=34;
@@ -92,7 +92,7 @@ for(let j=1;j<=5;j++){
 heading(summary.getRange("A13:F13"),ink);summary.getRange("A13:F13").format.rowHeight=29;
 const notes=[
   "Cách đọc ma trận",
-  "Trong trang Ma tran, lọc theo Pilot hoặc Kết luận của người viết. Bấm các ô nguồn để mở đúng trang PDF.",
+  "Trong trang Ma tran, lọc theo Pilot hoặc Kết luận nghiệm thu. Bấm các ô nguồn để mở đúng trang PDF.",
   "Đạt và Không đạt dựa trên số đo hoặc kết luận dưới ngưỡng mà dự án công bố. Đọc cột căn cứ để biết phạm vi xác nhận.",
   "Thiếu bằng chứng giữ mở hồ sơ khi thiếu mẫu số, thiếu một vế của mục tiêu hoặc dùng thước đo khác. Số 0 là kết quả khi nguồn ghi rõ 0.",
   "Không áp dụng theo FAME dùng cho phép thử dữ liệu ngoài ở Pilot 1. Nguồn chưa ghi nhận quyết định miễn trừ.",
@@ -175,7 +175,7 @@ pentagon.getRange("A1:G1").format.rowHeight = 32;
 pentagon.getRange("A2:G11").format.rowHeight = 25;
 pentagon.getRange("B2:F11").setNumberFormat("0.00");
 pentagon.getRange("G2:G9").format.font = {name:"Calibri",size:11,color:"#155B88",underline:"single"};
-pentagon.getRange("A10:A11").values = [["Người viết tính lại"], ["Chênh lệch (điểm)"]];
+pentagon.getRange("A10:A11").values = [["Điểm tính lại"], ["Chênh lệch (điểm)"]];
 for (const col of ["B","C","D","E","F"]) {
   pentagon.getRange(`${col}10`).formulas = [[`=ROUND(AVERAGE(${col}2:${col}8),2)`]];
   pentagon.getRange(`${col}11`).formulas = [[`=${col}10-${col}9`]];

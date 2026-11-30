@@ -46,7 +46,7 @@ def add_management_synthesis(doc, data):
 
     schedule = paragraph(
         "Nếu thiếu người kiểm tra.",
-        f"Người viết giả định mỗi hồ sơ cần một ca {HOURS} giờ, chỉ bắt đầu từ ngày giao "
+        f"Em giả định mỗi hồ sơ cần một ca {HOURS} giờ, chỉ bắt đầu từ ngày giao "
         f"ghi trên bìa. Trong mô phỏng ProjectLibre, thêm một người hỗ trợ làm số giờ "
         f"vượt năng lực nếu cùng giao ngày đầu giảm từ {a['request_excess']} xuống {b['request_excess']} giờ. "
         f"Sau khi dàn việc theo năng lực, số hồ sơ kịp mốc tăng từ {a['on_target']} lên "
@@ -63,12 +63,12 @@ def add_management_synthesis(doc, data):
     retro = data["retrospective"]
     quality = paragraph(
         "Nếu thiếu số đo để ký.",
-        f"Trong lần chấm độc lập của bài tập, cách A và cách B lần lượt duyệt nhầm "
+        f"Trong lần chấm độc lập sáu KPI, cách A và cách B lần lượt duyệt nhầm "
         f"{review['A']['false_approvals']}/{review['A']['missing_evidence_cases']} và "
         f"{review['B']['false_approvals']}/{review['B']['missing_evidence_cases']} hồ sơ "
         "thiếu căn cứ. Trong lần đối chiếu hồi cứu, số hồ sơ mở có ghi đầu mối đề xuất "
         f"tăng từ {retro['A']['with_owner']}/{retro['A']['open']} lên "
-        f"{retro['B']['with_owner']}/{retro['B']['open']}. Người viết đã ghi vai trò cần liên hệ. "
+        f"{retro['B']['with_owner']}/{retro['B']['open']}. Em đã ghi đầu mối cần liên hệ cho từng hồ sơ mở. "
         "Muốn xác nhận hồ sơ được xử lý, cần có phản hồi nhận việc và bằng chứng trả về. ",
     )
     source_link(
@@ -82,10 +82,10 @@ def add_management_synthesis(doc, data):
 
     usage = next(k for k in data["kpis"] if k["id"] == "K04")
     decision = paragraph(
-        "Quyết định người viết đề xuất.",
+        "Đề xuất.",
         f"Với K04, ngưỡng sử dụng là {usage['threshold']:.0%}. Phản hồi tích cực trong "
         "báo cáo đánh giá chưa cho biết bao nhiêu người đủ điều kiện đã sử dụng công cụ. "
-        "Giữ hồ sơ ở trạng thái chờ. Đầu mối vận hành Pilot 5 cần xác nhận kỳ đo, tổng số người "
+        "Em đề xuất giữ hồ sơ ở trạng thái chờ. Đầu mối vận hành Pilot 5 cần xác nhận kỳ đo, tổng số người "
         "đủ điều kiện và số người trong nhóm đó đã dùng công cụ. Khi nhận đủ căn cứ, người "
         "chấm tính lại tỷ lệ và so với ngưỡng. Mục 3.5 mô phỏng thời gian xử lý hồ sơ khi tăng nhân sự. "
         "Điều kiện ký của ca này được theo dõi dưới mã RR-04 ở Chương 5. ",

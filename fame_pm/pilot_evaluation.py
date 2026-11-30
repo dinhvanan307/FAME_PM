@@ -38,14 +38,14 @@ def feedback():
 def weight_finding():
     weights = json.loads((ROOT / "results/open23_runs.json").read_text())["pilot5"]["weights"]
     trial = next(p for p in weights["profiles"] if p["weights_percent"] == [50, 25, 25])
-    return (f"Trên ba tệp E/S/G gốc của Zenodo, người viết giữ nguyên {weights['tickers']} mã và từng dòng "
+    return (f"Trên ba tệp E/S/G gốc của Zenodo, em giữ nguyên {weights['tickers']} mã và từng dòng "
             f"đầu vào, thử {len(weights['profiles'])} cấu hình. So với ba trụ bằng nhau, tỷ trọng 50/25/25 "
             f"làm đổi thành phần top 5 ở {trial['rows_changing_top5_members_vs_equal']}/{weights['ordinal_rows']} dòng. "
             f"Bản xuất chỉ có {weights['unique_input_panels']} bộ điểm phân biệt và thiếu khóa ngày. "
-            "Phép thử đo độ nhạy của cách xếp hạng do người viết lập trình.")
+            "Phép thử đo độ nhạy của cách xếp hạng em dùng trong bài.")
 
 
-ACCEPTANCE = ("Người viết giữ mở P5-12 và P5-13. Để nghiệm thu, JRC/KM Cube cần cung cấp mã phiên bản và "
+ACCEPTANCE = ("Em giữ mở P5-12 và P5-13. Để nghiệm thu, JRC/KM Cube cần cung cấp mã phiên bản và "
               "bản ghi kiểm thử ít nhất năm mức theo đặc tả trên đúng giao diện và bộ tối ưu. Mỗi ca ghi "
               "đầu vào, vector E/S/G hiển thị, cấu hình được nhận và khuyến nghị đầu ra. Để kiểm tra độc lập liên hệ "
               "giữa từng góp ý và bản phát hành, cần yêu cầu thay đổi, người phê duyệt và phiên bản bàn giao tương ứng.")
@@ -96,19 +96,19 @@ def markdown(data, means):
         "phản ánh tự đánh giá về tuân thủ. Để xác nhận một tỷ lệ tuân thủ cần dữ liệu kiểm toán riêng. "
         + " · ".join(source("d63", p) for p in (11, 12, 13, 76)), "",
         "Bảng chép nhãn số in ở năm ô bên dưới biểu đồ của từng pilot. Mỗi liên kết mở đúng trang PDF tính từ bìa. "
-        "Hai dòng cuối phân biệt số FAME công bố với phép tính của người viết. Đơn vị là điểm trên thang 1–5.", "",
+        "Hai dòng cuối phân biệt số FAME công bố với điểm em tính lại. Đơn vị là điểm trên thang 1–5.", "",
         "| Pilot | " + " | ".join(DIMENSIONS) + " | Nguồn |", "|---|---:|---:|---:|---:|---:|---|",
     ]
     for row in [*data["pilots"], data["portfolio"]]:
         title = f"Pilot {row['pilot']}" if "pilot" in row else "FAME công bố"
         link = f"[Hình {row['figure']}, tr. {row['page']}]({page_url('d63', row['page'])})"
         lines.append("| " + " | ".join([title, *map(vi, row["scores"]), link]) + " |")
-    lines.extend(["| " + " | ".join(["Người viết tính lại", *map(vi, means), "Trung bình đều theo pilot"]) + " |", "",
-        "Người viết lấy tổng bảy điểm đã in của mỗi chiều chia bảy, làm tròn một lần đến hai chữ số. "
+    lines.extend(["| " + " | ".join(["Điểm tính lại", *map(vi, means), "Trung bình đều theo pilot"]) + " |", "",
+        "Em lấy tổng bảy điểm đã in của mỗi chiều chia bảy, làm tròn một lần đến hai chữ số. "
         "Cả năm phép tính khớp Hình 16. Chưa có phiếu từng người, cỡ mẫu từng câu và quy tắc xử lý câu bỏ trống "
         "để tính lại điểm của mỗi pilot từ đầu hoặc ước lượng độ bất định.", "",
         "## Quyết định quản lý từ bảng điểm", "",
-        "Phân tích của người viết. Điểm Technology bình quân là 3,28. Pilot 4 có Market 4,17 và Technology 2,33. "
+        "Phân tích. Điểm Technology bình quân là 3,28. Pilot 4 có Market 4,17 và Technology 2,33. "
         "Trước khi mở rộng, nên ưu tiên kiểm tra khả năng tích hợp và vận hành ở chính pilot này. "
         "Điểm Compliance 3,33 toàn dự án che khuất khoảng từ 1,00 ở Pilot 6 đến 5,00 ở Pilot 7. "
         "Người quản lý cần xem hồ sơ từng pilot trước khi phê duyệt rủi ro tuân thủ. "
@@ -122,7 +122,7 @@ def markdown(data, means):
     for row in feedback():
         links = " · ".join(source(d, p) for d, p in row["sources"])
         lines.extend([f"### {row['title']}", "", f"**{row['attribution']}.** {row['text']} {links}", ""])
-    lines.extend(["### Tái kiểm của người viết và quyết định nghiệm thu", "", weight_finding()
+    lines.extend(["### Kết quả tái kiểm và quyết định nghiệm thu", "", weight_finding()
                   + f" [Dữ liệu của tác giả]({ZENODO}) · [Đầu ra từng cấu hình](../results/open23_runs.json)", "",
                   ACCEPTANCE + " " + source("d64", 70)
                   + " · [Hồ sơ chứng cứ còn thiếu](../evidence/open23_requests.csv)", "",

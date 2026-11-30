@@ -152,7 +152,7 @@ def append_portfolio(doc):
         f"Bảng 1 của D6.4 liệt kê {len(findings)} pilot với {portfolio['total_use_cases']} ca sử dụng. "
         "D6.2 mô tả vận hành từng pilot. D6.3 ghi kết quả đánh giá. Các dẫn trang dưới đây "
         "dùng số trang của tệp PDF, tính cả trang bìa. Đoạn đầu của mỗi pilot dẫn số liệu do "
-        "FAME báo cáo. Phần tiếp theo nêu nhận định quản lý của người viết."
+        "FAME báo cáo. Sau mỗi kết quả, em nêu quyết định quản lý và bằng chứng còn thiếu."
     )
     for pilot in portfolio["pilots"]:
         n = pilot["pilot"]
@@ -172,7 +172,7 @@ def append_portfolio(doc):
     doc.add_paragraph(
         f"Thực nghiệm Pilot 7. Hàm kiểm tra ngưỡng từ kho mã IIoT của đối tác cho "
         f"kết quả dự kiến ở {checks} ca kiểm tra, với ba giá trị cho từng ngưỡng trong {upstream['boundaries']} ngưỡng "
-        f"của {tested}/{upstream['configured_rows']} dòng cấu hình. Người viết tạo đầu vào từ ngưỡng. "
+        f"của {tested}/{upstream['configured_rows']} dòng cấu hình. Em tạo đầu vào từ các ngưỡng này. "
         "Muốn đánh giá lỗi trên dây chuyền thực, cần chuỗi đo vận hành và các sự cố đã xác nhận. "
         "Hai cảm biến thiếu loại ngưỡng. Ở mã 75PI823, giá trị CSV có dấu phẩy khác với "
         "SQL khởi tạo. Đề xuất giữ mở ngoại lệ tới khi bên vận hành xác nhận đơn vị và cách nạp. "

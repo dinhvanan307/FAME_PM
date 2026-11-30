@@ -79,7 +79,7 @@ def append_register(doc):
     rows = read_matrix()
     counts = Counter(r["assessment"] for r in rows)
     summary = (
-        f"Đối chiếu toàn dự án. Trong {len(rows)} KPI của bảy pilot, người viết xếp "
+        f"Đối chiếu toàn dự án. Em đối chiếu {len(rows)} KPI của bảy pilot và xếp "
         f"{counts[STATUSES[0]]} đạt, {counts[STATUSES[1]]} không đạt, "
         f"{counts[STATUSES[2]]} thiếu bằng chứng và {counts[STATUSES[3]]} không áp dụng theo FAME. "
         "Phụ lục G–I lưu bằng chứng từng KPI, lý do đóng 2 trong 25 hồ sơ và dữ liệu cần xin cho 23 hồ sơ còn mở."
@@ -91,9 +91,9 @@ def append_register(doc):
     conclusion._p.addnext(paragraph._p)
     heading(doc, "G  Ma trận nghiệm thu theo 65 KPI")
     doc.add_paragraph(
-        "Người viết đối chiếu từng dòng trong bảy bảng chỉ tiêu của D6.4 với các bảng 1–7 "
-        "của D6.3. Mục tiêu và kết quả là thông tin do dự án công bố. Quyết định nghiệm thu "
-        "phản ánh đánh giá hồi cứu của người viết ở mức bằng chứng công khai."
+        "Em đối chiếu từng dòng trong bảy bảng chỉ tiêu của D6.4 với các bảng 1–7 "
+        "của D6.3. FAME công bố các mục tiêu và kết quả. Em đưa ra kết luận nghiệm thu "
+        "dựa trên bằng chứng công khai tại thời điểm rà soát."
     )
     t = table(
         doc,
@@ -144,7 +144,7 @@ def append_register(doc):
                 [
                     "Chỉ tiêu và nguồn PDF",
                     "Mục tiêu và kết quả FAME",
-                    "Nghiệm thu của người viết",
+                    "Kết luận nghiệm thu",
                 ],
                 [3.8, 6.35, 5.0],
             )
@@ -186,7 +186,7 @@ def append_review(doc, rows):
     heading(doc, "H  Rà soát bằng chứng cho 25 KPI còn mở")
     doc.add_paragraph(
         f"Lần rà ngày 23/11/2026 lấy phiên bản 6c929ea của ma trận làm mốc. "
-        f"Trong {len(reviewed)} hồ sơ đang mở, người viết đổi kết luận của {len(closed)} KPI "
+        f"Trong {len(reviewed)} hồ sơ đang mở, em cập nhật kết luận của {len(closed)} KPI "
         f"và giữ mở {len(reviewed) - len(closed)} KPI. Phần G ghi kết luận hiện hành cho toàn bộ dự án. "
         "Các trang dưới đây ghi từng bằng chứng mới và điều kiện cần để quyết định."
     )
@@ -205,7 +205,7 @@ def append_review(doc, rows):
         source_link(p, label, url)
         p.add_run("   ")
     doc.add_paragraph(
-        "Quy tắc của người viết. Đặc tả đặt hai ngưỡng tổng ở cấp pilot. Hồ sơ được đóng khi "
+        "Quy tắc nghiệm thu. Đặc tả đặt hai ngưỡng tổng ở cấp pilot. Hồ sơ được đóng khi "
         "có số người và số bảng cùng loại thực sự dùng trong cùng kỳ, kể cả khi dự án ghi chúng "
         "ở hai dòng khác nhau. Dữ liệu công bố chỉ cho kết luận về cả nhóm. Muốn biết từng người "
         "đã xem bao nhiêu bảng, cần nhật ký có mã người dùng và mã bảng."
@@ -213,7 +213,7 @@ def append_review(doc, rows):
     doc.add_paragraph(
         "Pilot 3 có sơ đồ, nguyên mẫu trực tuyến và triển khai AWS. Số endpoint trong mã chung, "
         "số khách mời hội nghị và số bản ghi trong bộ dữ liệu đều có thể đếm được, nhưng mỗi đại "
-        "lượng trả lời một câu hỏi khác. Với chỉ tiêu đo sử dụng hoặc kiểm thử, người viết tìm "
+        "lượng trả lời một câu hỏi khác. Với chỉ tiêu đo sử dụng hoặc kiểm thử, em tìm "
         "bản ghi của đúng pilot, đúng thao tác và đúng kỳ."
     )
     p = compact(doc.add_paragraph())
@@ -223,7 +223,7 @@ def append_review(doc, rows):
         example["review"]["sources"][1]["url"].split("#")[0] + "#page=33",
     )
     doc.add_paragraph(
-        "Ý nghĩa quản lý. Tỷ lệ hồ sơ cũ được chốt là 2/25 (8%) theo tính toán của người viết. "
+        "Phân tích. Sau khi rà thêm tài liệu, em chốt được 2/25 hồ sơ (8%). "
         "Con số này đo mức hoàn thiện hồ sơ nghiệm thu. Phép rà tài liệu không đo biến động hiệu suất của FAME. "
         "Để đóng các dòng còn lại, nhóm nghiệm thu có thể chuyển yêu cầu ở cột cuối cho bên phụ trách "
         "pilot và chỉ cập nhật khi nhận được bằng chứng cùng phạm vi."
@@ -241,7 +241,7 @@ def append_review(doc, rows):
                 [
                     "KPI và nguồn đối chiếu",
                     "Bằng chứng tìm thấy",
-                    "Kết luận của người viết",
+                    "Kết luận",
                 ],
                 [4.0, 5.7, 5.55],
             )
@@ -271,18 +271,18 @@ def append_execution(doc, rows):
     heading(doc, "I  Kiểm thử bằng dữ liệu và mã công khai")
     doc.add_paragraph(
         "Đợt kiểm thử lấy 23 hồ sơ đang mở ở commit 2ee5042 làm mốc. Với từng hồ sơ, "
-        "người viết xác định có thể đo trực tiếp thao tác nào, dùng mã của ai và còn thiếu đầu vào gì. "
+        "em xác định thao tác nào đo được, ai cung cấp mã và còn thiếu dữ liệu nào. "
         "Không hồ sơ nào thu được đủ các vế để đổi quyết định nghiệm thu. Các trang sau ghi kết quả "
-        "và yêu cầu dữ liệu cho từng mã. Tên bên giữ hồ sơ là đề xuất của người viết."
+        "và yêu cầu dữ liệu cho từng mã. Em đề xuất đầu mối có thể cung cấp hồ sơ cho từng mã."
     )
     doc.add_paragraph(
-        "Pilot 3. Người viết chạy hàm searchAssets từ gói FDAC gốc với ba ví dụ do FAME cung cấp. "
+        "Pilot 3. Em chạy hàm searchAssets từ gói FDAC gốc với ba ví dụ do FAME cung cấp. "
         "Cả ba giữ nguyên nội dung truy vấn và trả được phản hồi thử. Tầng truyền dữ liệu dùng mẫu "
         "trong bộ nhớ. Kết quả chỉ xác nhận mã máy khách chuyển đúng ba truy vấn và nhận phản hồi giả lập. Muốn xét ngưỡng vận hành "
         "của Pilot 3, cần đếm các sự kiện thực tế theo loại và kỳ."
     )
     doc.add_paragraph(
-        "Pilot 5. Trên 604 dòng và 100 mã của bản Zenodo v1, người viết lần lượt thay trọng số của "
+        "Pilot 5. Trên 604 dòng và 100 mã của bản Zenodo v1, em lần lượt thay trọng số của "
         "một trụ và chia đều phần còn lại cho hai trụ kia. Mỗi tổ hợp được so với trọng số ba trụ "
         "bằng nhau trên cùng dòng. Bảng ghi số dòng thay đổi ít nhất một mã trong top 5. "
         "Điểm bằng nhau được xếp theo mã cổ phiếu tăng dần."
@@ -301,7 +301,7 @@ def append_execution(doc, rows):
     doc.add_paragraph(
         f"15 cấu hình × 604 dòng cho 9.060 bảng xếp hạng. Dữ liệu có {fifth['weights']['unique_input_panels']} "
         "bộ điểm E/S/G phân biệt khi so toàn bộ 100 mã. Các dòng lặp được giữ đúng số lần trong bản xuất. "
-        "Phép thử này dùng mã của người viết để tính điểm trên dữ liệu FAME. Nghiệm thu giao diện và "
+        "Em viết mã tính điểm từ dữ liệu FAME để thực hiện phép thử này. Nghiệm thu giao diện và "
         "bộ tối ưu vẫn cần thử cùng các cấu hình trên bản Pilot 5 đã bàn giao."
     )
     p = compact(doc.add_paragraph())
