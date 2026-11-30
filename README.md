@@ -4,7 +4,7 @@ Repo này là nơi thực hiện bài phân tích. Có thể lấy dữ liệu, 
 
 | Muốn làm gì? | Mở từ đây |
 |---|---|
-| Tra theo mẫu INTERLINK, khung EVM và phép so sánh A/B | [Các phần tương ứng và nguồn](docs/ra-soat-truoc-khi-nop.md#ba-bài-tham-khảo-của-học-phần) · [Lịch mô phỏng D6.4 mở bằng ProjectLibre](results/D6_4_kich_ban_ProjectLibre.xml) · [Ba kịch bản và mốc đối chiếu](results/d64_review_scenarios.csv) |
+| Theo dõi quyết định quản lý từ hồ sơ FAME đến phép thử | [Các phần tương ứng và nguồn](docs/ra-soat-truoc-khi-nop.md#cách-chọn-phương-pháp-cho-fame) · [Lịch mô phỏng D6.4 mở bằng ProjectLibre](results/D6_4_kich_ban_ProjectLibre.xml) · [Ba kịch bản và mốc đối chiếu](results/d64_review_scenarios.csv) |
 | Tra một rủi ro qua Bảng 5.1–5.4 | [Sổ mã RR](evidence/risk_register.csv) · [Các vấn đề đã quan sát](evidence/risk_issues.csv) · [Ca RR-04 và điều kiện kiểm tra lại](docs/phan-tich-quan-ly.md#rr-04-duyệt-kpi-thiếu-bằng-chứng) |
 | So tải QA trước và sau khi thêm người cho D2.4, D3.5, D3.6 | [Mô hình, giả định và lệnh chạy](results/qa/) · [Nhu cầu giao cùng ngày](results/qa/nhu_cau.pod) · [Ngày giao sau cân tải](results/qa/can_tai.pod) · Mục 3.5 |
 | Tra tiến độ của 32 báo cáo FAME | [Hạn, ngày giao, phiên bản và bìa nguồn](evidence/deliverables.csv) · [Lịch ProjectLibre](FAME_Lich_ProjectLibre.pod) · [Cách chạy và đọc ngoại lệ](evidence/README.md#đối-chiếu-32-bìa-báo-cáo) · Chương 3 và Phụ lục L |
@@ -61,7 +61,7 @@ FAME (*Federated decentralized trusted dAta Marketplace for Embedded finance*) l
 
 ## Báo cáo và tệp thực hành
 
-- [Báo cáo cuối kỳ dạng PDF](./FAME_Bao_cao_cuoi_ky.pdf) và [bản Word](./FAME_Bao_cao_cuoi_ky.docx). Chương 3 trình bày D6.4 và kỳ RP2. Mục 6.5 ghi kết quả hồi cứu, mục 6.6 trình bày 12 quyết định từ hai người chấm độc lập.
+- [Báo cáo cuối kỳ dạng PDF](./FAME_Bao_cao_cuoi_ky.pdf) và [bản Word](./FAME_Bao_cao_cuoi_ky.docx). Hai định dạng dùng chung bản thảo tiếng Việt. Mục 1.5 chỉ cách lần về dữ liệu. Chương 3 có lịch D6.4, kỳ RP2 và mô phỏng tải QA. Mục 6.5–6.6 phân tích hai cách nghiệm thu. Mục 7.4–7.5 tổng hợp quyết định và giới hạn bằng chứng. Mục lục và danh mục bảng, hình dẫn đến đúng vị trí trong cả hai tệp.
 - [Lịch ProjectLibre](./FAME_Lich_ProjectLibre.pod) và [bản Microsoft Project XML](./FAME_Lich_MS_Project.xml). Mở tệp .pod bằng ProjectLibre. Các dòng 24–26 hiển thị khoảng báo cáo RP2 và hai ngày ranh giới do CORDIS công bố.
 - [Workbook nghiệm thu hồi cứu](./FAME_Nghiem_thu_6_KPI.xlsx) lưu quyết định ban đầu, phép kiểm tra và sổ đối chiếu ngày.
 

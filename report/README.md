@@ -28,6 +28,8 @@ python -m fame_pm.kpi_matrix
 
 Phần 6.2 lấy chuỗi quyết định của Pilot 5 từ [sổ phản hồi](../evidence/pilot5_feedback.json) và kết quả chạy trọng số. Mục 7.1 và Phụ lục J liên hệ quyết định nghiệm thu với [35 điểm Pentagon](../evidence/innovation_pentagon.json). Trang **Innovation Pentagon** của Excel lấy cùng bộ điểm và dùng công thức tính lại Hình 16. [Phương pháp và lệnh đối chiếu](../docs/innovation-pentagon.md)
 
+Phần quy tắc kiểm chứng ở mục 1.4–1.5 và ba câu trả lời ở mục 7.5 do [mã dựng khung nghiên cứu](study_framework.py) tạo. Mục 7.4 dùng [phép đối chiếu](management_synthesis.py) giữa tải QA, kết quả chấm độc lập và hồ sơ thiếu căn cứ. Các bảng phụ lục được [gắn chú thích](exhibit_captions.py) trước khi [dựng mục lục và đối chiếu số trang](vietnamese_contents.py).
+
 ## Cập nhật Phụ lục K
 
 Đặt phiếu trả của vòng P5-V1 vào `du_lieu/phieu_pilot5/P1.xlsx` và `du_lieu/phieu_pilot5/P2.xlsx`. Có thể đặt từng phiếu khi nhận được. Chạy từ thư mục gốc:
@@ -42,7 +44,7 @@ Nếu lưu phiếu ở thư mục riêng khác, dùng `--pilot5-ballots "/đư�
 
 Bảng 3.1 tổng hợp cả bảy gói công việc. Trang mở đầu phụ lục liên kết A–L tới đúng tiêu đề trong Word và PDF. Kết luận lấy các số đếm của vòng xác nhận từ [phép đo 100 mã](../Pilot5_nghiem_thu/phep_do.json), cùng nguồn với Phụ lục K. Chương 3 và Phụ lục L lấy số liệu từ [32 cặp ngày đã đối chiếu](../evidence/deliverables.csv). [Cách kiểm lại bìa PDF, lịch XML và bản ProjectLibre](../evidence/README.md#đối-chiếu-32-bìa-báo-cáo).
 
-Bản nộp tổ chức bảy chương thành bốn phần. Mục 2.5, 3.4 và 5.3 lần lượt phân tích nguồn lực, kịch bản tiến độ và ưu tiên rủi ro theo mẫu INTERLINK. Mục 6.6 hiển thị chênh lệch B trừ A. Quá trình dựng đối chiếu [CSV và lịch kịch bản](../results/d64_review_scenarios.csv) bằng `python -m fame_pm.review_scenario --check`.
+Bản nộp có một bìa và một bản tóm tắt bằng tiếng Việt. Phần đầu dùng số La Mã, Chương 1 bắt đầu từ trang 1. Mục lục tạo từ tiêu đề thật của bảy chương và Phụ lục A–L. Hai danh mục bảng và hình dùng chú thích của cùng bản dựng. Mục 2.5, 3.4 và 5.3 lần lượt phân tích nguồn lực, kịch bản tiến độ và ưu tiên rủi ro của FAME. Mục 6.6 hiển thị chênh lệch B trừ A. Quá trình dựng đối chiếu [CSV và lịch kịch bản](../results/d64_review_scenarios.csv) bằng `python -m fame_pm.review_scenario --check`.
 
 Mục 3.5 lấy ngày giao và số giờ vượt năng lực từ [mô hình QA](../results/qa/). Bản dựng kiểm cả XML và CSV bằng `python -m fame_pm.qa_capacity --check`. Phần mở Phụ lục K lấy kết quả chấm K01–K06 từ thống kê ở mục 6.6 và đếm phiếu R1–R6 bằng bộ tổng hợp riêng.
 

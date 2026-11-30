@@ -14,7 +14,6 @@ import sys
 import tempfile
 
 from docx import Document
-from pypdf import PdfReader
 
 ROOT = Path(__file__).resolve().parents[1]
 STEM = "FAME_Bao_cao_cuoi_ky"
@@ -24,10 +23,14 @@ from Pilot5_nghiem_thu.tong_hop import PUBLIC_RESULT, report_review
 from fame_pm.qa_capacity import make_jobs, metrics
 from fame_pm.review_scenario import scenarios
 from report.appendix_directory import add_appendix_directory
+from report.exhibit_captions import add_exhibit_captions
 from report.kpi_appendix import append_register
 from report.pilot_evaluation import add_pilot_evaluation
 from report.pilot5_acceptance import append_acceptance
 from report.marketsense_sp100 import append_marketsense
+from report.vietnamese_contents import rebuild_vietnamese_contents, save_pdf_render_copy, update_index_cache
+from report.management_synthesis import add_management_synthesis
+from report.study_framework import add_study_framework
 from report.schedule import append_schedule
 from report.risk_chapter import fill_risk_chapter
 
@@ -197,6 +200,8 @@ def append_portfolio(doc):
 
 def export_pdf(binary, docx, directory):
     with tempfile.TemporaryDirectory() as profile:
+        render_input = Path(profile) / docx.name
+        save_pdf_render_copy(docx, render_input)
         cmd = [
             binary,
             "-env:UserInstallation=" + Path(profile).resolve().as_uri(),
@@ -205,52 +210,13 @@ def export_pdf(binary, docx, directory):
             "pdf",
             "--outdir",
             str(directory),
-            str(docx),
+            str(render_input),
         ]
         subprocess.run(cmd, check=True, capture_output=True)
     pdf = directory / (STEM + ".pdf")
     if not pdf.is_file() or pdf.stat().st_size == 0:
         raise RuntimeError("LibreOffice did not produce the PDF")
     return pdf
-
-
-def update_index_cache(doc, pdf):
-    # Word stores cached page numbers separately from the clickable destinations.
-    # Derive printed numbers from the actual render, including unnumbered covers.
-    reader = PdfReader(pdf)
-    printed = {}
-    for page in reader.pages:
-        lines = page.extract_text().strip().splitlines()
-        if lines and lines[0].strip().isdigit():
-            printed[page.indirect_reference.idnum] = int(lines[0].strip())
-    fields = [p for p in doc.paragraphs if p._p.xpath("./w:hyperlink[@w:anchor]")]
-    resolved = []
-    for page in reader.pages:
-        indices = [
-            int(m[1])
-            for line in page.extract_text().splitlines()
-            if (m := re.search(r"\.{2,}\s*(\d+)\s*$", line))
-        ]
-        if not indices:
-            continue
-        positions = set()
-        for ref in page.get("/Annots", []):
-            a = ref.get_object()
-            dest = a.get("/Dest")
-            if isinstance(dest, list) and hasattr(dest[0], "idnum") and dest[0].idnum in printed:
-                positions.add((round(float(a["/Rect"][1]), 1), printed[dest[0].idnum]))
-        actual = [n for _, n in sorted(positions, reverse=True)]
-        if len(actual) != len(indices):
-            raise ValueError("Could not match all rendered index entries")
-        resolved.extend(actual)
-    if len(fields) != len(resolved):
-        raise ValueError("Incomplete PDF index")
-    changed = False
-    for field, n in zip(fields, resolved):
-        el = field._p.xpath("./w:r/w:t")[-1]
-        changed |= el.text != str(n)
-        el.text = str(n)
-    return changed
 
 
 def main():
@@ -277,6 +243,8 @@ def main():
     doc = Document(ROOT / "report/mau_bien_tap.docx")
     fill_risk_chapter(doc, data["kpis"])
     fill(doc, report_fields(data))
+    add_management_synthesis(doc, data)
+    add_study_framework(doc, data)
     append_portfolio(doc)
     append_register(doc)
     add_pilot_evaluation(doc)
@@ -284,6 +252,8 @@ def main():
     append_marketsense(doc)
     append_schedule(doc, data["schedule"])
     add_appendix_directory(doc)
+    add_exhibit_captions(doc)
+    rebuild_vietnamese_contents(doc)
     if not args.pdf:
         # A Word-only export can reuse the released field cache without a renderer.
         # New anchors are resolved by Word or by a subsequent --pdf build.

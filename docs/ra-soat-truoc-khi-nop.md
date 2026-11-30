@@ -2,9 +2,11 @@
 
 Phạm vi toàn dự án gồm **7 pilot và 14 ca sử dụng**. Bài đã đối chiếu cả bảy pilot qua ba lần bàn giao: D6.4 xác định phạm vi và chỉ tiêu, D6.2 mô tả tích hợp, D6.3 đánh giá kết quả. Phần thực hành có hai đối tượng riêng: dữ liệu ESG do nhóm tác giả phát hành ở Pilot 5 và mã kiểm tra chất lượng cảm biến của đối tác Pilot 7. Lịch ProjectLibre theo dõi đủ 32 báo cáo trong danh mục công khai. Buổi chấm độc lập đo sáu KPI được chọn của Pilot 5. Các mẫu số này phục vụ những quyết định khác nhau. [Tổng quan FAME](https://www.fame-horizon.eu/the-project/) · [Chỉ mục được sinh từ ba PDF](../results/pilot_portfolio.json)
 
-## Ba bài tham khảo của học phần
+## Cách chọn phương pháp cho FAME
 
-Mẫu gần nhất về nội dung là *Phân tích dự án INTERLINK* của Vũ Phúc Anh, báo cáo cuối kỳ 37 trang. Phần 1 trình bày dự án và đầu ra. Phần 2 rà WBS, Gantt, nguồn lực, rủi ro, chi phí và tổng hợp kết quả (trang PDF 2–34). Trang 34 giới thiệu hướng mô phỏng phần tiếp theo. Bản được cung cấp kết thúc bằng thuật ngữ và tài liệu tham khảo. Báo cáo EVM của Phạm Quang Vinh, trang PDF 14 và 50–53, hướng dẫn cách đọc riêng số liệu tham khảo và kịch bản tự tính. Bài phân tích Luo et al. của Vũ Phúc Anh, trang PDF 33–41, minh họa cách giữ cùng đối tượng quan sát và so sánh hai phương án. Đây là ba tài liệu tham khảo về cách làm bài. Số liệu FAME có nguồn riêng cho từng nhận định.
+Báo cáo theo hai câu hỏi quản lý. Với một sản phẩm giao trễ, cần kiểm tra mốc nào, ai có thể can thiệp và thay đổi đó tác động đến ngày giao ra sao? Với một KPI chờ nghiệm thu, cần số đo nào để PM ký và ai có thể cung cấp số đo? Bảng dưới đây dẫn tới lịch, sổ rủi ro và thí nghiệm tương ứng. Mục 7.4–7.5 của báo cáo tổng hợp quyết định và điều kiện để áp dụng sang dự án khác.
+
+Trong các bài cùng học phần, báo cáo *FBI Sentinel* của Phạm Quang Vinh gợi cách trình bày mục lục nhiều cấp, hồ sơ nguồn, câu hỏi nghiên cứu và giới hạn kết luận (trang PDF 5–9, 70–74, 78–104). Bài *INTERLINK* của Vũ Phúc Anh gợi cách theo một sản phẩm qua WBS, tiến độ, nguồn lực, rủi ro và chi phí (trang PDF 7–34). Bài EVM của Vinh và bài phân tích Luo và cộng sự của Phúc Anh là các tham khảo bổ sung về cách xác định phạm vi số liệu và lập phép so sánh. Số liệu trong bảng dưới lấy từ hồ sơ FAME và các phép thử của bài này.
 
 | Nội dung tham khảo | Áp dụng trong báo cáo FAME | Kết quả và giới hạn |
 |---|---|---|
