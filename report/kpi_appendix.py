@@ -84,12 +84,6 @@ def append_register(doc):
         f"{counts[STATUSES[2]]} thiếu bằng chứng và {counts[STATUSES[3]]} không áp dụng theo FAME. "
         "Phụ lục G–I lưu bằng chứng từng KPI, lý do đóng 2 trong 25 hồ sơ và dữ liệu cần xin cho 23 hồ sơ còn mở."
     )
-    pilot_result = next(p for p in doc.paragraphs if p.text.startswith("Ở Pilot 5, nhóm FAME báo cáo"))
-    pilot_result.insert_paragraph_before(
-        f"Từ đặc tả và kết quả FAME công bố, người viết đối chiếu {len(rows)} KPI của bảy thí điểm. "
-        f"Có {counts[STATUSES[0]]} chỉ tiêu đạt, {counts[STATUSES[1]]} không đạt, {counts[STATUSES[2]]} thiếu bằng chứng "
-        f"và {counts[STATUSES[3]]} chỉ tiêu FAME ghi không áp dụng. Phụ lục G dẫn tới trang nguồn của từng chỉ tiêu."
-    )
     conclusion = next(
         p for p in doc.paragraphs if p.text.startswith("Kết quả so sánh quản lý.")
     )

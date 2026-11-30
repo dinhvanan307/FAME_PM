@@ -1,6 +1,6 @@
 # Các kết luận đã sửa trước khi nộp báo cáo FAME
 
-Đối chiếu ngày 30/11/2026. Cột trang dùng số in ở chân trang. Trang in 1 là trang thứ 11 của tệp PDF. Hai bản có cùng 97 trang. Dấu → cho biết vị trí ở bản trước và sau khi sửa. Lời nói đầu, từ viết tắt, hồ sơ dự án và bảng ghi nguồn vẫn giữ chức năng cung cấp bối cảnh. Các kết luận về tiến độ, nghiệm thu và hiệu quả được kiểm riêng theo đơn vị quan sát. [Bản trước khi rà](https://github.com/dinhvanan307/FAME_PM/blob/541e25e5a2f3cebb32c12ea2a64bdfd3ecbefade/FAME_Bao_cao_cuoi_ky.pdf) · [Bản nộp sau rà](../FAME_Bao_cao_cuoi_ky.pdf)
+Đối chiếu ngày 30/11/2026. Cột trang dùng số in ở chân trang. Trang in 1 là trang thứ 11 của tệp PDF. Hai bản có cùng 97 trang. Dấu → cho biết vị trí ở bản trước và sau khi sửa. Lời nói đầu, từ viết tắt, hồ sơ dự án và bảng ghi nguồn vẫn giữ chức năng cung cấp bối cảnh. Các kết luận về tiến độ, nghiệm thu và hiệu quả được kiểm riêng theo đơn vị quan sát. [Bản trước khi rà](https://github.com/dinhvanan307/FAME_PM/blob/541e25e5a2f3cebb32c12ea2a64bdfd3ecbefade/FAME_Bao_cao_cuoi_ky.pdf) · [Bản PDF ở lần rà này](https://github.com/dinhvanan307/FAME_PM/blob/c929e8cc4536cf54ffd9f4c9d778367b7606a08a/FAME_Bao_cao_cuoi_ky.pdf)
 
 | Trang in trước → sau | Vấn đề khi đọc bản cũ | Nội dung đã sửa và bằng chứng để kiểm |
 |---|---|---|

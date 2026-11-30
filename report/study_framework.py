@@ -34,16 +34,6 @@ def add_subsection(before, title, text):
 
 
 def add_study_framework(doc, data):
-    method = next(p for p in doc.paragraphs if p.text.startswith("Cách lựa chọn phương pháp."))
-    method.clear()
-    method.add_run("Cách lựa chọn phương pháp.  ").bold = True
-    method.add_run(
-        "Để tìm sản phẩm cần rà soát, người viết đối chiếu hạn và ngày giao cùng phiên bản. "
-        "Để xét nghiệm thu điểm ESG, người viết tính lại kết quả từ dữ liệu mà nhóm Pilot 5 "
-        "đã phát hành. Để biết checklist có giúp người duyệt ra quyết định chính xác hơn hay "
-        "không, hai người chấm cùng sáu KPI và kết quả được đối chiếu với tiêu chí có nguồn. "
-        "[5, Bảng 43] [6, Bảng 5] [9] [Phụ lục L]"
-    )
     for p in doc.paragraphs:
         if p.text.startswith("Cách đọc sổ.") and "INTERLINK" in p.text:
             p.clear()
