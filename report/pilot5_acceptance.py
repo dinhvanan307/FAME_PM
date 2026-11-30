@@ -32,8 +32,8 @@ def append_acceptance(doc, review):
     p = doc.add_paragraph()
     p.add_run("Dữ liệu và tiêu chí. ").bold = True
     p.add_run(f"Đã kiểm dung lượng và MD5 của {len(data['files'])} CSV. Dòng 1 dùng hiệu chuẩn. "
-              f"Trên 603 dòng tiếp theo, ngưỡng từng ô là 10⁻⁸ điểm. Khi khóa tiêu chí ở commit 7ac10f3, em đã biết kết quả "
-              "của lượt thăm dò. Lượt xác nhận dùng lại cùng bản phát hành.")
+              f"Trên 603 dòng tiếp theo, ngưỡng từng ô là 10⁻⁸ điểm. Tại thời điểm khóa tiêu chí (commit 7ac10f3), kết quả "
+              "của lượt thăm dò đã có sẵn. Lượt xác nhận dùng lại cùng bản phát hành.")
     p = doc.add_paragraph()
     p.add_run("Phạm vi tái kiểm trên bản xuất v1. ").bold = True
     p.add_run(f"Lần đầu ghép được {data['tickers'] - len(rows)} mã với một ngành. Lượt sau kiểm đủ "
@@ -110,7 +110,7 @@ def append_weight_evidence(doc):
     sources = json.loads((ROOT / "results/pilot_portfolio.json").read_text(encoding="utf-8"))["sources"]
     heading(doc, "K  Kiểm chứng năm mức trọng số E/S/G")
     doc.add_paragraph(
-        "Ngày 26/11/2026, em rà lại R4 và R6. D6.4 yêu cầu ít nhất năm mức phần trăm "
+        "Đợt rà soát ngày 26/11/2026 tập trung vào hai tiêu chí R4 và R6. D6.4 yêu cầu ít nhất năm mức phần trăm "
         "cho mỗi chỉ tiêu. D6.3 ghi chức năng hiển thị và điều chỉnh đã có. Kết quả năm mức "
         "ở dòng ngay phía trên thuộc chỉ tiêu tỷ trọng ESG so với lợi nhuận tài chính."
     )
@@ -129,7 +129,7 @@ def append_weight_evidence(doc):
         ("R6\nP5-13",
          "Hình 43 cho chọn trọng số ESG tùy chỉnh, ô đang để trống. Hình 44 ghi danh mục "
          "MS023 ngày 18/09/2025, gồm ABBV.US 15,54% và CVS.US 14,90%.",
-         "Giữ mở. Ảnh trong báo cáo FAME cho thấy một danh mục mẫu. Trong lần rà này, em đối chiếu các ảnh FAME công bố. Còn thiếu chuỗi đầu vào E/S/G và "
+         "Giữ mở. Ảnh trong báo cáo FAME cho thấy một danh mục mẫu. Bằng chứng của lần rà này giới hạn ở các ảnh FAME công bố. Còn thiếu chuỗi đầu vào E/S/G và "
          "khuyến nghị ghép được theo từng lượt ở ít nhất năm cấu hình.",
          [("D6.2 · hình 43", "d62", 48), ("Hình 44", "d62", 49)]),
     ]
@@ -144,7 +144,7 @@ def append_weight_evidence(doc):
             source_link(p, label, sources[document]["url"] + f"#page={page}")
         td(cells[2], decision)
     doc.add_paragraph(
-        "Em cũng rà bốn gói mã công khai của marketplace và các khung hình demo. "
+        "Đợt rà soát còn bao quát bốn gói mã công khai của marketplace và các khung hình demo. "
         "Các nguồn này chưa cung cấp bộ kiểm thử năm mức. D1.4 xác định KM/JRC vận hành "
         "dịch vụ theo thuê bao. Phép thử 15 cấu hình trên CSV trong bài chỉ đo thay đổi thứ hạng."
     )

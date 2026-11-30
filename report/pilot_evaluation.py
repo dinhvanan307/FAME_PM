@@ -42,7 +42,7 @@ def add_pilot_evaluation(doc):
 
     p = sections["7.2"].insert_paragraph_before()
     p.add_run("Mức trưởng thành theo Innovation Pentagon. ").bold = True
-    p.add_run("Em tổng hợp bảy hình tự đánh giá ở Phụ lục J. Trung bình bảy pilot khớp "
+    p.add_run("Phụ lục J tổng hợp điểm từ bảy hình tự đánh giá của FAME. Trung bình bảy pilot khớp "
               "giá trị FAME công bố trên cả năm chiều. Pilot 5 tự chấm tuân thủ 4,60/5. Để chốt "
               "P5-08 vẫn cần đếm số danh mục đạt chuẩn trên tổng số danh mục được kiểm tra.")
     sources(p, [("d63", 51), ("d63", 52), ("d63", 82)])
@@ -53,7 +53,7 @@ def add_pilot_evaluation(doc):
                           "Bộ Excel gồm bốn phần về kỹ thuật, kinh doanh, bảng hỏi Pentagon và hội thảo. "
                           "Khi đánh giá toàn dự án, FAME kết hợp bảng điểm này với KPI trước/sau và ý kiến các bên liên quan.")
     sources(p, [("d63", 11), ("d63", 12), ("d63", 76)])
-    caption_text = "Điểm FAME công bố và điểm trung bình em tính lại"
+    caption_text = "Điểm FAME công bố và kết quả tính lại trung bình bảy thí điểm"
     caption = doc.add_paragraph(f"Bảng J.1. {caption_text}", style="Caption")
     # Match the existing list of tables, including its clickable page-reference field.
     anchor = "pentagon_scores"
@@ -93,7 +93,7 @@ def add_pilot_evaluation(doc):
               "Đây là điểm tự đánh giá tại pha 1. Để đo thay đổi sau điều chỉnh cần khảo sát lặp cùng thang đo và kiểm tra thành phần người trả lời. Chưa có phiếu gốc để tính lại điểm từng pilot.")
     p = doc.add_paragraph()
     p.add_run("Hàm ý quản lý. ").bold = True
-    p.add_run("Pilot 4 có điểm thị trường 4,17 và công nghệ 2,33. Em đề xuất kiểm tra vận hành "
+    p.add_run("Pilot 4 có điểm thị trường 4,17 và công nghệ 2,33. Hai điểm số này là cơ sở để đề xuất kiểm tra vận hành "
               "và tích hợp trước quyết định nhân rộng. Điểm tuân thủ trải từ 1,00 ở Pilot 6 đến 5,00 ở Pilot 7. "
               "Vì vậy, cần rà hồ sơ tuân thủ từng pilot trước khi quyết định chấp nhận rủi ro. Mục 6.2 minh họa "
               "cách dùng phản hồi của người dùng để đặt điều kiện nghiệm thu ở Pilot 5.")

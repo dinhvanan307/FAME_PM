@@ -23,7 +23,7 @@ def append_marketsense(doc):
     labels = (("buy", "Mua"), ("hold", "Giữ"), ("sell", "Bán"))
     heading(doc, "K  Tín hiệu MarketSenseAI và lời giải thích")
     doc.add_paragraph(
-        f"Trong {integer(n)} tín hiệu do mô hình sinh, nhãn giữ xuất hiện nhiều nhất. Em đếm lại từ "
+        f"Trong {integer(n)} tín hiệu do mô hình sinh, nhãn giữ xuất hiện nhiều nhất. Phép đếm sử dụng "
         f"CSV gốc của Fatouros và Metaxas, gồm {data['unique_tickers']} mã S&P 100 ở "
         f"{len(data['by_date'])} ngày cuối tháng. Tệp có cả ngày 31/12/2022, trước mốc "
         "01/01/2023 trong mô tả Zenodo. Kỳ cuối là 29/02/2024."
@@ -79,8 +79,8 @@ def append_marketsense(doc):
     )
     doc.add_paragraph(
         "Ảnh bảng xếp hạng ở trang PDF 64 của D6.4 có khóa thời gian sử dụng được. Bảng đề "
-        "tháng 3/2024, còn trường Predicted at ghi 29/02/2024. Em chép các dòng nhìn "
-        f"thấy và ghép theo đúng mã cùng ngày dự báo. Ghép được {len(joined)}/{snapshot['visible_rows']} "
+        "tháng 3/2024, còn trường Predicted at ghi 29/02/2024. Các dòng nhìn "
+        f"thấy trong ảnh được chép lại và ghép theo mã cùng ngày dự báo. Ghép được {len(joined)}/{snapshot['visible_rows']} "
         f"dòng ảnh, tương ứng {len(joined)} trong {sum(february.values())} mã của kỳ đó. "
         f"Cả {snapshot['same_signal']} dòng đều ghi mua ở hai nguồn. Ví dụ dưới đây giữ "
         "thang điểm hiển thị của FAME. Ảnh chỉ ghi ngày dự báo của bảng, không ghi ngày "
@@ -96,7 +96,7 @@ def append_marketsense(doc):
         f"Phân tích. Ảnh chỉ bao phủ {len(joined)} trong "
         f"{data['by_date'][day]['buy']} mã có tín hiệu mua ngày đó. "
         f"Còn {integer(snapshot['signal_rows_without_snapshot'])} quan sát thiếu điểm ESG ghép được. "
-        f"Em đối chiếu được {len(joined)} dòng trùng mã và ngày dự báo. Ngày cập nhật từng điểm ESG và các kỳ còn lại "
+        f"Phép đối chiếu xác nhận {len(joined)} dòng trùng mã và ngày dự báo. Ngày cập nhật từng điểm ESG và các kỳ còn lại "
         "cần thêm bằng chứng. Tập con chỉ có nhãn mua nên chưa thể đánh giá tác động của ESG "
         "lên lựa chọn mua, giữ hoặc bán. R4 và R6 vẫn cần năm cấu hình trọng số từ công cụ gốc."
     )
@@ -113,9 +113,9 @@ def append_marketsense(doc):
     with (ROOT / "evidence/pilot5_esg_pdf_screen.csv").open(encoding="utf-8", newline="") as stream:
         reports = list(csv.DictReader(stream))
     doc.add_paragraph(
-        f"Ngày 27/11/2026, em tìm trong phần văn bản của {len(reports)} báo cáo FAME "
-        f"({integer(sum(int(r['pdf_pages']) for r in reports))} trang PDF), xem hình ở các trang liên quan, "
-        "đối chiếu bản giới thiệu Pilot 5, ba bộ slide webinar, ảnh Showcase và năm video. "
+        f"Đợt rà soát ngày 27/11/2026 bao quát phần văn bản của {len(reports)} báo cáo FAME "
+        f"({integer(sum(int(r['pdf_pages']) for r in reports))} trang PDF), hình ở các trang liên quan, "
+        "bản giới thiệu Pilot 5, ba bộ slide webinar, ảnh Showcase và năm video. "
         f"Trước khi rà có {review['baseline']} khóa đã xác minh. Số khóa mới đủ điều kiện là "
         f"{review['added']}. Tổng sau khi rà là {review['verified']}/{integer(n)}."
     )
@@ -163,7 +163,7 @@ def append_marketsense(doc):
     all_ticker = sum(item["ticker_columns"] == item["columns"] for item in csv_files)
     heading(doc, "K  Truy tìm bản xếp hạng tháng và ngày của 604 dòng ESG")
     doc.add_paragraph(
-        "Ngày 27/11/2026, em kiểm tra hai nguồn có thể bổ sung bằng chứng cho "
+        "Đợt đối chiếu ngày 27/11/2026 tập trung vào hai nguồn có thể bổ sung bằng chứng cho "
         f"{integer(remaining)} tín hiệu. Bảng 27 của D1.4 trải qua hai trang PDF. Trang 47 "
         "mô tả JSON khoảng 11 KB, được tạo lại hằng tháng cho danh mục Aggressive ESG-Selective. "
         "Trang 48 ghi KM và JRC nắm quyền và phân phối qua FAME Marketplace bằng token hoặc "

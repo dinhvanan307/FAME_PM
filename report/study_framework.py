@@ -40,7 +40,7 @@ def add_study_framework(doc, data):
             p.add_run("Cách đọc sổ.  ").bold = True
             p.add_run(
                 "Mỗi mã RR bắt đầu ở Bảng 5.1. Bảng 5.2 dùng lại mã khi có sự việc đã quan sát. "
-                "Bảng 5.3 xếp hạng các rủi ro em có căn cứ để chấm điểm. "
+                "Bảng 5.3 xếp hạng những rủi ro có đủ căn cứ chấm điểm. "
                 "Bảng 5.4 theo riêng RR-04 và ghi bằng chứng cần bổ sung cho từng KPI."
             )
     end = chapter_end(doc, "1.3 ")
@@ -59,8 +59,8 @@ def add_study_framework(doc, data):
         "bìa theo ngày lịch. Giá trị dương là số ngày trễ. Hạn trên bìa là mốc so sánh có "
         "thể truy nguồn. Muốn quy chậm trễ cho một khâu hoặc xác định độ trễ toàn dự án cần "
         "thêm quan hệ tiền nhiệm, lịch cập nhật và biên bản phê duyệt đổi hạn. Trong thử "
-        "nghiệm tải QA, em giữ nguyên danh sách hồ sơ, khối lượng và lịch làm việc "
-        "khi thay đổi số người kiểm tra. [14, thực hành 9–10] [mục 3.1, 3.5]",
+        "nghiệm tải QA, hai phương án dùng cùng danh sách hồ sơ, khối lượng và lịch làm việc "
+        "để so sánh tác động của việc bổ sung người kiểm tra. [14, thực hành 9–10] [mục 3.1, 3.5]",
     )
     end.insert_paragraph_before("1.5  Nguồn dữ liệu và cách kiểm chứng", style="Heading 2")
     p = add_subsection(
@@ -107,7 +107,7 @@ def add_study_framework(doc, data):
     a, b = review["A"], review["B"]
     add_subsection(
         end, "7.5.3  Checklist cải thiện được gì?",
-        "Ở bảng hồi cứu B, em đề xuất đầu mối xử lý cho ba hồ sơ đang mở. Trong buổi chấm "
+        "Bảng hồi cứu B ghi đầu mối đề xuất cho cả ba hồ sơ đang mở. Trong buổi chấm "
         f"độc lập, cách A khớp tham chiếu {a['matches']}/{a['n']} lần, cách B khớp "
         f"{b['matches']}/{b['n']} lần. Thời gian từ lúc hiển thị đến lúc bấm chỉ đo thao tác "
         "trên phiếu. Muốn biết thời gian thẩm định thực sự thay đổi ra sao, lần sau phải "
@@ -115,8 +115,8 @@ def add_study_framework(doc, data):
     )
     add_subsection(
         end, "7.5.4  Kết quả học phần và giới hạn áp dụng",
-        "Em dựng WBS và ma trận trách nhiệm, lập lịch ProjectLibre, kiểm số liệu "
-        "bằng Excel và Python, rồi nối quyết định nghiệm thu với sổ rủi ro. Bảng 7.2 chỉ ra "
+        "Các sản phẩm thực hành gồm WBS, ma trận trách nhiệm, lịch ProjectLibre, kết quả kiểm số liệu "
+        "bằng Excel và Python, cùng sổ rủi ro có liên kết đến từng quyết định nghiệm thu. Bảng 7.2 chỉ ra "
         "hồ sơ minh chứng cho từng miền tri thức. Khi áp dụng vào dự án khác, có thể dùng "
         "lại cách lập hồ sơ và tách dữ liệu quan sát khỏi kịch bản. Cần đo lại năng lực QA, "
         "độ khó của hồ sơ và kinh nghiệm người chấm trước khi dự báo hiệu quả.",

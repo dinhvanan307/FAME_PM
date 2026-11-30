@@ -56,7 +56,7 @@ FAME (*Federated decentralized trusted dAta Marketplace for Embedded finance*) l
 
 ## Nội dung
 
-- [Phân tích vòng đời dự án FAME](./FAME_Phan_tich_vong_doi_du_an.md) theo dõi quyết định tài trợ, cách thu thập yêu cầu, tiến độ bàn giao, chi phí, rủi ro và kết quả sau khi dự án kết thúc. Bài ghi nguồn cho số liệu và nêu rõ các phép tính, nhận định của em.
+- [Phân tích vòng đời dự án FAME](./FAME_Phan_tich_vong_doi_du_an.md) theo dõi quyết định tài trợ, cách thu thập yêu cầu, tiến độ bàn giao, chi phí, rủi ro và kết quả sau khi dự án kết thúc. Mỗi số liệu công bố đều có nguồn đối chiếu. Các phần phân tích trình bày cách tính, kết quả và căn cứ cho từng đề xuất.
 - [Kiểm tra dữ liệu ESG và tín hiệu AI](./esg-data-audit/README.md) đi sâu vào một câu hỏi liên quan đến Pilot 5 về xếp hạng ESG và tối ưu danh mục. Hai tệp công khai có đủ thông tin để ghép điểm ESG với tín hiệu MarketSenseAI theo đúng mã cổ phiếu và ngày giao dịch hay không?
 
 ## Báo cáo và tệp thực hành
@@ -73,7 +73,7 @@ FAME (*Federated decentralized trusted dAta Marketplace for Embedded finance*) l
 
 Ngày 23/11/2026, hai người chấm độc lập hoàn tất [phiếu P1](./Cham_doc_lap/Duyet_nhanh_P1.html) và [phiếu P2](./Cham_doc_lap/Duyet_nhanh_P2.html). Tải tệp HTML và mở bằng trình duyệt để dùng phiếu. Mỗi phiếu ghi sáu lần bấm, tự đo thời gian từng KPI và xuất CSV.
 
-Cả hai cách đều duyệt 6/6 KPI và khớp tham chiếu của người viết ở 3/6 KPI. Ba KPI còn thiếu bằng chứng là tỷ lệ sử dụng, tương quan tín hiệu và mức cải thiện danh mục. Thời gian trung bình từ hiển thị đến bấm là 1,579 giây/KPI khi chấm thông thường và 1,192 khi có gợi ý checklist. Trung vị theo thứ tự là 0,757 và 1,301 giây. Buổi này chưa chứng minh gợi ý làm giảm thời gian thẩm định. [Bảng Excel tổng hợp hai điều kiện](./Cham_doc_lap/Ket_qua/Tong_hop_A_B.xlsx)
+Với mỗi cách chấm, cả 6/6 KPI đều được duyệt. Trong đó, 3/6 quyết định khớp với kết quả tham chiếu lập từ hồ sơ công khai. Ba KPI còn thiếu bằng chứng là tỷ lệ sử dụng, tương quan tín hiệu và mức cải thiện danh mục. Thời gian trung bình từ hiển thị đến bấm là 1,579 giây/KPI khi chấm thông thường và 1,192 khi có gợi ý checklist. Trung vị theo thứ tự là 0,757 và 1,301 giây. Buổi này chưa chứng minh gợi ý làm giảm thời gian thẩm định. [Bảng Excel tổng hợp hai điều kiện](./Cham_doc_lap/Ket_qua/Tong_hop_A_B.xlsx)
 
 ### Mẫu Excel ba lựa chọn cho buổi chấm chi tiết
 

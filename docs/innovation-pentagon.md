@@ -4,7 +4,7 @@
 
 Ở pha 1, các pilot và bên liên quan trả lời câu hỏi theo thang 1–5. FAME tổng hợp điểm theo năm chiều. Bộ Excel của FAME gồm bốn phần về kỹ thuật, kinh doanh, bảng hỏi Pentagon và hội thảo. Ở pha 2, FAME đối chiếu điểm trưởng thành với biến động KPI và ý kiến bên liên quan. Một điểm ở trục Compliance phản ánh tự đánh giá về tuân thủ. Để xác nhận một tỷ lệ tuân thủ cần dữ liệu kiểm toán riêng. [D6.3 tr. 11](https://www.fame-horizon.eu/wp-content/uploads/2025/05/FAME-D6.3-Techno-Economic-Evaluation-and-Stakeholders-Feedback.pdf#page=11) · [D6.3 tr. 12](https://www.fame-horizon.eu/wp-content/uploads/2025/05/FAME-D6.3-Techno-Economic-Evaluation-and-Stakeholders-Feedback.pdf#page=12) · [D6.3 tr. 13](https://www.fame-horizon.eu/wp-content/uploads/2025/05/FAME-D6.3-Techno-Economic-Evaluation-and-Stakeholders-Feedback.pdf#page=13) · [D6.3 tr. 76](https://www.fame-horizon.eu/wp-content/uploads/2025/05/FAME-D6.3-Techno-Economic-Evaluation-and-Stakeholders-Feedback.pdf#page=76)
 
-Bảng chép nhãn số in ở năm ô bên dưới biểu đồ của từng pilot. Mỗi liên kết mở đúng trang PDF tính từ bìa. Hai dòng cuối phân biệt số FAME công bố với điểm em tính lại. Đơn vị là điểm trên thang 1–5.
+Bảng chép nhãn số in ở năm ô bên dưới biểu đồ của từng pilot. Mỗi liên kết mở đúng trang PDF tính từ bìa. Hai dòng cuối đối chiếu điểm FAME công bố với điểm trung bình tính lại từ bảy pilot. Đơn vị là điểm trên thang 1–5.
 
 | Pilot | Market | Customer | Compliance | Resources | Technology | Nguồn |
 |---|---:|---:|---:|---:|---:|---|
@@ -18,7 +18,7 @@ Bảng chép nhãn số in ở năm ô bên dưới biểu đồ của từng pi
 | FAME công bố | 3,85 | 3,63 | 3,33 | 3,51 | 3,28 | [Hình 16, tr. 82](https://www.fame-horizon.eu/wp-content/uploads/2025/05/FAME-D6.3-Techno-Economic-Evaluation-and-Stakeholders-Feedback.pdf#page=82) |
 | Điểm tính lại | 3,85 | 3,63 | 3,33 | 3,51 | 3,28 | Trung bình đều theo pilot |
 
-Em lấy tổng bảy điểm đã in của mỗi chiều chia bảy, làm tròn một lần đến hai chữ số. Cả năm phép tính khớp Hình 16. Chưa có phiếu từng người, cỡ mẫu từng câu và quy tắc xử lý câu bỏ trống để tính lại điểm của mỗi pilot từ đầu hoặc ước lượng độ bất định.
+Điểm trung bình của mỗi chiều bằng tổng bảy điểm công bố chia cho bảy, làm tròn đến hai chữ số thập phân. Cả năm phép tính khớp Hình 16. Chưa có phiếu từng người, cỡ mẫu từng câu và quy tắc xử lý câu bỏ trống để tính lại điểm của mỗi pilot từ đầu hoặc ước lượng độ bất định.
 
 ## Quyết định quản lý từ bảng điểm
 
@@ -34,7 +34,7 @@ D6.3 gọi M28–M36 (tháng 4–12/2025) là kỳ đánh giá pha 2 và vẫn l
 
 ### Quyết định và giới hạn truy vết
 
-**FAME và nhận định về phạm vi.** Trong M31–M33, nhóm phân tích phản hồi và chỉnh thuật toán, giao diện. FAME ghi rõ các vòng góp ý dẫn tới chỉnh cách gán trọng số, bộ lọc mặc định và phần hiển thị. Theo em, các điều chỉnh này vẫn nằm trong phạm vi hiện có. Hồ sơ công khai chưa chỉ ra người phê duyệt và phiên bản của từng thay đổi. Buổi tháng 11 dùng bản đã cập nhật. [D6.3 tr. 55](https://www.fame-horizon.eu/wp-content/uploads/2025/05/FAME-D6.3-Techno-Economic-Evaluation-and-Stakeholders-Feedback.pdf#page=55) · [D6.3 tr. 74](https://www.fame-horizon.eu/wp-content/uploads/2025/05/FAME-D6.3-Techno-Economic-Evaluation-and-Stakeholders-Feedback.pdf#page=74)
+**FAME và nhận định về phạm vi.** Trong M31–M33, nhóm FAME phân tích phản hồi và điều chỉnh thuật toán, giao diện. Theo FAME, các vòng góp ý dẫn tới thay đổi cách gán trọng số, bộ lọc mặc định và cách hiển thị kết quả. Xét theo đặc tả, các điều chỉnh này vẫn thuộc phạm vi đã xác định. Hồ sơ công khai chưa nêu người phê duyệt hoặc phiên bản tương ứng với từng thay đổi. Buổi tháng 11 sử dụng bản đã cập nhật. [D6.3 tr. 55](https://www.fame-horizon.eu/wp-content/uploads/2025/05/FAME-D6.3-Techno-Economic-Evaluation-and-Stakeholders-Feedback.pdf#page=55) · [D6.3 tr. 74](https://www.fame-horizon.eu/wp-content/uploads/2025/05/FAME-D6.3-Techno-Economic-Evaluation-and-Stakeholders-Feedback.pdf#page=74)
 
 ### Thay đổi quan sát được ở sản phẩm
 
@@ -46,9 +46,9 @@ D6.3 gọi M28–M36 (tháng 4–12/2025) là kỳ đánh giá pha 2 và vẫn l
 
 ### Kết quả tái kiểm và quyết định nghiệm thu
 
-Trên ba tệp E/S/G gốc của Zenodo, em giữ nguyên 100 mã và từng dòng đầu vào, thử 15 cấu hình. So với ba trụ bằng nhau, tỷ trọng 50/25/25 làm đổi thành phần top 5 ở 39/604 dòng. Bản xuất chỉ có 3 bộ điểm phân biệt và thiếu khóa ngày. Phép thử đo độ nhạy của cách xếp hạng em dùng trong bài. [Dữ liệu của tác giả](https://zenodo.org/records/17175084) · [Đầu ra từng cấu hình](../results/open23_runs.json)
+Phép thử so sánh 15 cấu hình trọng số trên cùng 100 mã, giữ nguyên từng dòng dữ liệu trong ba tệp E/S/G từ Zenodo. So với cách chia đều trọng số cho ba trụ, tỷ trọng 50/25/25 làm đổi thành phần top 5 ở 39/604 dòng. Bản xuất chỉ có 3 bộ điểm phân biệt và thiếu khóa ngày. Kết quả cho thấy thứ hạng trong phép thử nhạy với lựa chọn trọng số. [Dữ liệu của tác giả](https://zenodo.org/records/17175084) · [Đầu ra từng cấu hình](../results/open23_runs.json)
 
-Em giữ mở P5-12 và P5-13. Để nghiệm thu, JRC/KM Cube cần cung cấp mã phiên bản và bản ghi kiểm thử ít nhất năm mức theo đặc tả trên đúng giao diện và bộ tối ưu. Mỗi ca ghi đầu vào, vector E/S/G hiển thị, cấu hình được nhận và khuyến nghị đầu ra. Để kiểm tra độc lập liên hệ giữa từng góp ý và bản phát hành, cần yêu cầu thay đổi, người phê duyệt và phiên bản bàn giao tương ứng. [D6.4 tr. 70](https://www.fame-horizon.eu/wp-content/uploads/2026/02/FAME-D6.4-Use-Cases-Specification-and-Pilot-Sites-Preparation.-II.pdf#page=70) · [Hồ sơ chứng cứ còn thiếu](../evidence/open23_requests.csv)
+P5-12 và P5-13 còn thiếu bằng chứng nghiệm thu. JRC/KM Cube cần cung cấp mã phiên bản và bản ghi kiểm thử ít nhất năm mức theo đặc tả trên giao diện và bộ tối ưu của Pilot 5. Với mỗi mức, hồ sơ cần ghi đầu vào, trọng số E/S/G hiển thị, cấu hình mà bộ tối ưu tiếp nhận và khuyến nghị đầu ra. Để xác định góp ý nào dẫn tới thay đổi trong từng bản phát hành, cần đối chiếu phiếu yêu cầu thay đổi, tên người phê duyệt và phiên bản bàn giao. [D6.4 tr. 70](https://www.fame-horizon.eu/wp-content/uploads/2026/02/FAME-D6.4-Use-Cases-Specification-and-Pilot-Sites-Preparation.-II.pdf#page=70) · [Hồ sơ chứng cứ còn thiếu](../evidence/open23_requests.csv)
 
 ## Chạy lại từ thư mục gốc
 

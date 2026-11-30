@@ -41,7 +41,7 @@ def append_schedule(doc, schedule):
                 "https://www.fame-horizon.eu/deliverables-download/",
             )
             doc.add_paragraph(
-                "Cách tính. Em lấy ngày giao trừ hạn ghi trên cùng bìa và tính theo ngày lịch, kể cả cuối tuần và ngày lễ. Số dương là trễ, số âm là sớm, số 0 là đúng ngày. Đơn vị quan sát là phiên bản công khai của từng sản phẩm."
+                "Cách tính. Độ lệch bàn giao bằng ngày giao trừ hạn ghi trên cùng bìa. Đơn vị là ngày lịch, kể cả cuối tuần và ngày lễ. Số dương là trễ, số âm là sớm, số 0 là đúng ngày. Mỗi dòng ứng với một phiên bản công khai của sản phẩm."
             )
         t = table(
             doc,

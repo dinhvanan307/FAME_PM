@@ -71,7 +71,7 @@ const title = mergedText(summary,"A1:F1","Nghiệm thu 65 KPI của FAME");
 heading(title, ink);
 title.format.font = {name:"Calibri", size:18,bold:true,color:"#FFFFFF"};
 title.format.rowHeight=38;
-const intro=mergedText(summary,"A2:F2","Đặc tả D6.4 và kết quả giai đoạn 2 trong D6.3. Em đối chiếu kết quả với mục tiêu gốc để đưa ra kết luận.");
+const intro=mergedText(summary,"A2:F2","Mỗi kết luận nghiệm thu dựa trên đối chiếu giữa mục tiêu trong đặc tả D6.4 và kết quả giai đoạn 2 do FAME công bố trong D6.3.");
 intro.format.rowHeight=36; intro.format.wrapText=true;
 summary.getRange("A5:F5").values = [["Pilot","Số KPI",...states]];
 heading(summary.getRange("A5:F5")); summary.getRange("A5:F5").format.rowHeight=34;

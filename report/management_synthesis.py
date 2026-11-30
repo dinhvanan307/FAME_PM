@@ -46,7 +46,7 @@ def add_management_synthesis(doc, data):
 
     schedule = paragraph(
         "Nếu thiếu người kiểm tra.",
-        f"Em giả định mỗi hồ sơ cần một ca {HOURS} giờ, chỉ bắt đầu từ ngày giao "
+        f"Mô hình giả định mỗi hồ sơ cần một ca {HOURS} giờ và chỉ được xử lý từ ngày giao "
         f"ghi trên bìa. Trong mô phỏng ProjectLibre, thêm một người hỗ trợ làm số giờ "
         f"vượt năng lực nếu cùng giao ngày đầu giảm từ {a['request_excess']} xuống {b['request_excess']} giờ. "
         f"Sau khi dàn việc theo năng lực, số hồ sơ kịp mốc tăng từ {a['on_target']} lên "
@@ -68,7 +68,7 @@ def add_management_synthesis(doc, data):
         f"{review['B']['false_approvals']}/{review['B']['missing_evidence_cases']} hồ sơ "
         "thiếu căn cứ. Trong lần đối chiếu hồi cứu, số hồ sơ mở có ghi đầu mối đề xuất "
         f"tăng từ {retro['A']['with_owner']}/{retro['A']['open']} lên "
-        f"{retro['B']['with_owner']}/{retro['B']['open']}. Em đã ghi đầu mối cần liên hệ cho từng hồ sơ mở. "
+        f"{retro['B']['with_owner']}/{retro['B']['open']}. Mỗi hồ sơ mở đã có đầu mối đề xuất để liên hệ. "
         "Muốn xác nhận hồ sơ được xử lý, cần có phản hồi nhận việc và bằng chứng trả về. ",
     )
     source_link(
@@ -85,7 +85,7 @@ def add_management_synthesis(doc, data):
         "Đề xuất.",
         f"Với K04, ngưỡng sử dụng là {usage['threshold']:.0%}. Phản hồi tích cực trong "
         "báo cáo đánh giá chưa cho biết bao nhiêu người đủ điều kiện đã sử dụng công cụ. "
-        "Em đề xuất giữ hồ sơ ở trạng thái chờ. Đầu mối vận hành Pilot 5 cần xác nhận kỳ đo, tổng số người "
+        "K04 cần tiếp tục chờ bằng chứng về mức sử dụng. Đầu mối vận hành Pilot 5 cần xác nhận kỳ đo, tổng số người "
         "đủ điều kiện và số người trong nhóm đó đã dùng công cụ. Khi nhận đủ căn cứ, người "
         "chấm tính lại tỷ lệ và so với ngưỡng. Mục 3.5 mô phỏng thời gian xử lý hồ sơ khi tăng nhân sự. "
         "Điều kiện ký của ca này được theo dõi dưới mã RR-04 ở Chương 5. ",
