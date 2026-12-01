@@ -6,7 +6,7 @@ Các số trang bên dưới là số in ở chân trang của báo cáo.
 
 ## Phần đầu · Vì sao chọn FAME?
 
-**Lời nói đầu** trình bày lý do chọn FAME, một dự án AI và dữ liệu tài chính có nhiều đơn vị cùng tham gia bàn giao sản phẩm. **Tóm tắt** giới thiệu các hồ sơ dùng trong phân tích, biện pháp quản lý đã thử và kết quả. **Lời cảm ơn** ghi nhận sự hướng dẫn của giảng viên, việc công bố dữ liệu của nhóm FAME và đóng góp của hai người tham gia chấm. **Lời cam đoan** nêu trách nhiệm đối với số liệu, nhận định và việc sử dụng công cụ AI. Danh mục bảng và các phụ lục giúp tra cứu bằng chứng cho từng kết quả.
+**Lời nói đầu** trình bày lý do chọn FAME, một dự án AI và dữ liệu tài chính có nhiều đơn vị cùng tham gia bàn giao sản phẩm. **Tóm tắt** giới thiệu các hồ sơ dùng trong phân tích, biện pháp quản lý đã thử và kết quả. **Lời cảm ơn** ghi nhận sự hướng dẫn của giảng viên và ý nghĩa của những kinh nghiệm từ học phần đối với công việc sau này. **Lời cam đoan** nêu trách nhiệm đối với số liệu, nhận định và việc sử dụng công cụ AI. Danh mục bảng và các phụ lục giúp tra cứu bằng chứng cho từng kết quả.
 
 ## Chương 1 (tr. 1–3) · Cần trả lời những câu hỏi nào và đo bằng cách nào?
 
